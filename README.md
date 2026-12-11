@@ -1,8 +1,20 @@
-# Kuttanad flood intelligence · Kerala, August 2018
+# Kuttanad flood intelligence
 
-Open-data prototype that **detects** flooding from satellite radar and **predicts** location-based flood likelihood up to 72 hours ahead, for the Kuttanad wetlands (Alappuzha, Kerala) during the August 2018 floods. One command runs both tasks end to end and produces an offline dashboard.
+Kuttanad floods almost every year, and much of its farmland lies below sea level.<br>
+This prototype is for disaster management officials in Alappuzha district, Kerala.<br>
+It maps floodwater seen by satellite and estimates where flooding may occur up to 72 hours later.<br>
+On 21 August 2018, radar mapped **20.7 km² of potential new inundation**. A second satellite showed partial agreement.<br>
+![Satellite map of potential inundation in the Kuttanad study window on 21 August 2018](outputs/observed_flood_extent_wgs84.png)
 
-> **EXPERIMENTAL research output - not an official flood warning.** Forecasts are retrospective, built from the NOAA GEFSv12 *reforecast*. They review how the method behaves. They are not what a forecaster could have issued in 2018, and they must not be used for operational decisions. Official warnings in India come from IMD, CWC and the Kerala State Disaster Management Authority.
+[Open the dashboard on GitHub Pages](https://dinesh-2108.github.io/kuttanad-flood-intel/outputs/dashboard.html)
+
+## What the August floods showed
+
+Where both satellites had usable observations, Sentinel-1 radar and Sentinel-2 optical imagery agreed on enough newly flooded pixels for an F1 score of 0.69. They observed the area about 28 hours apart.
+
+On two flood-event dates, the 72-hour model beat a baseline based on the last radar observation. Brier scores were **0.23 versus 0.33** on 21 August and **0.15 versus 0.26** on 27 August (lower is better). Both forecasts underestimated the number of affected cells. Across the full evaluation, persistence scored better overall, **0.080 versus 0.088** for the model. Removing forecast rainfall slightly improved the model's score. Local river flow and tide measurements are candidates to test next.
+
+These experimental estimates use retrospective weather forecasts. The water-history layer includes observations through 2020, which limits how the historical scores can be interpreted. Official flood warnings come from the responsible authorities.
 
 | | |
 |---|---|
@@ -113,7 +125,7 @@ docs/                  data access, screenshots
 REPORT.md              final technical report (Phases 1–4)
 ```
 
-`phase1/`, `detection/` and `prediction/` keep their own README, REPORT, CHANGELOG and SHA256SUMS. The Phase 3 `legacy/` folder (the reviewed first version) is not copied here. It stays in `Kerala-Phase3-revised.zip`, and its lines were removed from `prediction/SHA256SUMS`.
+Each phase includes its own documentation and file checksums.
 
 ## Reproducibility notes
 
@@ -134,5 +146,5 @@ cd ../prediction && python fetch_radar_grid.py && python fetch_basin_rain.py imd
 
 ## Credits and terms
 
-Contains modified Copernicus Sentinel data 2015–2019, processed by Microsoft Planetary Computer (Sentinel-1 RTC, Sentinel-2 L2A). Rainfall: IMD Pune 0.25° gridded rainfall (Pai et al. 2014). Forecast rain: NOAA/NCEP GEFSv12 reforecast (NOAA Open Data Dissemination on AWS). Water history: EC JRC Global Surface Water v1.3 (Pekel et al. 2016). Terrain: Copernicus DEM GLO-30, © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA. Basins: WWF HydroSHEDS HydroBASINS (Lehner and Grill 2013). Event context: CWC *Study Report: Kerala Floods of August 2018*. Check each provider's terms before redistributing extracts. No licence has been chosen for the code yet. The team should add one before making the repository public.
+Contains modified Copernicus Sentinel data 2015–2019, processed by Microsoft Planetary Computer (Sentinel-1 RTC, Sentinel-2 L2A). Rainfall: IMD Pune 0.25° gridded rainfall (Pai et al. 2014). Forecast rain: NOAA/NCEP GEFSv12 reforecast (NOAA Open Data Dissemination on AWS). Water history: EC JRC Global Surface Water v1.3 (Pekel et al. 2016). Terrain: Copernicus DEM GLO-30, © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA. Basins: WWF HydroSHEDS HydroBASINS (Lehner and Grill 2013). Event context: CWC *Study Report: Kerala Floods of August 2018*. Check each provider's terms before redistributing extracts. Project code is available under the [MIT License](LICENSE). Third-party data retain their provider terms.
 

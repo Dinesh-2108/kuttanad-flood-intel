@@ -2,7 +2,7 @@
 
 **Revised 11 December 2026 IST · Study area and data readiness**
 
-Open [the offline evidence preview](index.html) first. The [inventory](inventory.csv) gives sources, dates, processing, terms and limitations. The [review response](REVIEW.md) tracks F1–F7. [Reproduction instructions](RUN.md) cover the included files and restricted downloads.
+Open [the offline evidence preview](index.html) first. The [inventory](inventory.csv) gives sources, dates, processing, terms and limitations. The [review response](REVIEW.md) summarizes data-readiness checks. [Reproduction instructions](RUN.md) cover the included files and restricted downloads.
 
 ## Study decision
 

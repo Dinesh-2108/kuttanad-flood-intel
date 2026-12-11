@@ -6,7 +6,7 @@
 
 ## Summary
 
-This revision responds to the Phase 3 validation review (21/30). Four things changed:
+The revised forecast uses four changes.
 
 - **The target is now flood-like.** A 1 km cell counts as anomalous inundation when its radar water fraction on non-permanent land rises at least 20 percentage points above the same-season median of the 2015–2017 reference years, and to at least double that median. Only July–November dates are used. The April–June field water that formed all the old positives is excluded.
 - **Forecasts are location-based.** Each forecast covers 80 assessed 1 km cells for 4 cycles × 5 horizons, rather than one number for the whole window.
@@ -36,14 +36,14 @@ All cycles start at 00 UTC. Local time is UTC + 5 h 30 min. Each entry is the ar
 
 Valid times: +6 h = 06:00 UTC and +12 h = 12:00 UTC on the start day, then +24/48/72 h = 00:00 UTC on the following days. The model under-predicted the extent of the flood in both verified cycles, but less than persistence did. The spatial pattern was good: cell AUC was 0.88 on 21 Aug and 0.999 on 27 Aug. At a 0.5 cut-off there were 15 and 38 hits and no false alarms. See [results/case-verification.csv](results/case-verification.csv) and [results/verification-maps.png](results/verification-maps.png).
 
-**Why the horizons still differ only a little, and the "wrong" way.** Probabilities fall slightly with horizon because the observed antecedent-rain index decays towards the valid time, while forecast rain adds almost nothing (F2). The 13 Aug run's GEFS rain was far too low (F5), so the later horizons could not show the rise that actually happened. The 6 h and 12 h horizons are still extrapolations: there are no radar labels at those lead times.
+**Why the horizons still differ only a little, and the "wrong" way.** Probabilities fall slightly with horizon because the observed antecedent-rain index decays towards the valid time, while forecast rain adds almost nothing. The 13 Aug run's GEFS rain was far too low, so the later horizons could not show the rise that actually happened. The 6 h and 12 h horizons are still extrapolations: there are no radar labels at those lead times.
 
 ## Inputs and provenance
 
 | Input | Coverage and processing | Use |
 |---|---|---|
 | Sentinel-1 RTC VV/VH (Planetary Computer) | Track 165 descending, **125 dates, 2015–2019**. Rebuilt per pixel on the Phase 2 10 m grid with the original method: slice merging, complete 5×5 linear boxcar, 0.25 dB bins. **All 78 original dates reproduce the archived histograms bin-for-bin.** Water = VV < −15 dB and VH < −22 dB (unchanged). Shipped as packed masks in `data/radar-grid/`. | Cell and window state (prior anomaly), labels, QC |
-| JRC Global Surface Water occurrence 1984–2015 | From Phase 2, on the same grid. Occurrence ≥ 90% = permanent water. All of it predates the study years. | Permanent-water mask, radar QC, per-cell seasonality |
+| JRC Global Surface Water occurrence through 2020 | From Phase 2, on the same grid. Occurrence ≥ 90% = permanent water. Its coverage extends beyond the evaluation dates and can influence both predictors and labels. | Permanent-water mask, radar QC, per-cell seasonality |
 | Copernicus GLO-30 DEM | From Phase 2, on the same grid. | Per-cell median elevation |
 | IMD 0.25° gauge rainfall | 2015–2019. **Basin mean of the 8 grid cells inside the 11 HydroBASINS units** that drain to Kuttanad, plus the two original cells. These reproduce the archived `imd.csv` exactly. Date D covers 03 UTC D−1 to 03 UTC D, which was checked against GEFS in 2016–17 (correlation 0.76 for this alignment, against 0.54 and 0.37 for the others). | Soil-wetness index (API), routed runoff index |
 | NOAA GEFSv12 reforecast APCP | 0.25°, the same 8 basin cells and the original point. Fetched per GRIB message by byte range. Initialisations at label −1, −2 and −3 days (control), plus the four case cycles × 5 members. Issue, step, unit and grid are checked for every message. | Forecast basin rain, bias-corrected |
@@ -53,8 +53,8 @@ GEFSv12 is a **retrospective reforecast**. The "issue" times are simulated forec
 
 ## Target, model and time controls
 
-1. **Radar QC (F4).** For each scene, the share of permanent-water pixels classified dark must be at least 60%. In 2016–17 the values cluster at 72–94%, apart from two clear outliers. The rule fails 6 of 125 scenes: 27 Jun 2017, 19 Sep 2017, 29 May 2018, 10 Jun 2018, **16 Jul 2018** and 21 Oct 2019. On 16 Jul 2018 only **0.4%** of permanent water was dark (median VV of the window −8.75 dB). That points to wind-roughened water during a period the Kerala memorandum describes as flooded. Failed scenes are never used as labels or as prior state. The forecast falls back to the last scene that passed.
-2. **Seasonal anomaly target (F1).** For each cell, compare the dark fraction on non-permanent land with the median of the reference-year scenes within ±31 days of the same day of year. The window widens to ±45 or ±60 days if fewer than 2 scenes are found. Reference years are 2015–2017. A reference-year label uses only the *other* reference years, so it is not compared with itself. Event = anomaly ≥ 20 pp **and** fraction ≥ 2 × max(median, 2%). Only **July–November** label dates count. Over April–June, field water from the paddy calendar recurs each year (and in 2015–17 its timing shifted by weeks), so a seasonal anomaly there still mostly measures farming. The reference years 2015–17 contain **no window-scale flood**. They have only 26 cell-level events across 34 dates. This is the fundamental data limitation: a model fitted on these years alone cannot learn the flood response.
+1. **Radar QC.** For each scene, the share of permanent-water pixels classified dark must be at least 60%. In 2016–17 the values cluster at 72–94%, apart from two clear outliers. The rule fails 6 of 125 scenes: 27 Jun 2017, 19 Sep 2017, 29 May 2018, 10 Jun 2018, **16 Jul 2018** and 21 Oct 2019. On 16 Jul 2018 only **0.4%** of permanent water was dark (median VV of the window −8.75 dB). That points to wind-roughened water during a period the Kerala memorandum describes as flooded. Failed scenes are never used as labels or as prior state. The forecast falls back to the last scene that passed.
+2. **Seasonal anomaly target.** For each cell, compare the dark fraction on non-permanent land with the median of the reference-year scenes within ±31 days of the same day of year. The window widens to ±45 or ±60 days if fewer than 2 scenes are found. Reference years are 2015–2017. A reference-year label uses only the *other* reference years, so it is not compared with itself. Event = anomaly ≥ 20 pp **and** fraction ≥ 2 × max(median, 2%). Only **July–November** label dates count. Over April–June, field water from the paddy calendar recurs each year (and in 2015–17 its timing shifted by weeks), so a seasonal anomaly there still mostly measures farming. The reference years 2015–17 contain **no window-scale flood**. They have only 26 cell-level events across 34 dates. This is the fundamental data limitation: a model fitted on these years alone cannot learn the flood response.
 3. **Rolling origin.** Each forecast is fitted on every in-season label whose radar ended at least 24 h before its issue time. The reference years are always included, plus any earlier 2018/2019 labels. Thresholds and seasonal baselines always come from the reference years only. A 2015–17-only fit is reported alongside.
 4. **Predictors (all non-negative slopes, ridge penalty, standardised within each fit):**
    - the cell's prior anomaly and the window's prior anomaly, from the last QC-passed scene ending at least 24 h before issue and at most 40 days old;
@@ -66,7 +66,7 @@ GEFSv12 is a **retrospective reforecast**. The "issue" times are simulated forec
    The memory, unit-hydrograph and runoff constants were set beforehand and not tuned. One extra predictor (rain since the last radar pass) was tried *after* seeing results. It changed Brier by less than 0.001 and was not adopted.
 5. **Leakage controls kept.** No observed rain after D−2. Radar ends at least 24 h before issue. Thresholds, baselines and the GEFS bias correction come from 2015–17 only. GEFS is labelled as a reforecast. `verify.py` checks every row for these rules and for the rolling-origin cutoffs.
 
-## GEFS under-forecast and bias handling (F5)
+## GEFS under-forecast and bias handling
 
 For the 13 Aug 00 UTC run, over the same 72 h window (IMD dates 14–16 Aug):
 

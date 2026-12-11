@@ -26,7 +26,7 @@ The main honest finding: with the open inputs we could get, **forecast rainfall 
 | Radar coverage | Sentinel-1 track 165 descending, about 00:41 UTC (06:11 IST), passes on 9, 21 and 27 Aug 2018. There is no pass during the 10–20 Aug peak |
 | Drivers for prediction | 11 HydroBASINS level-8 units that drain to Kuttanad. Rainfall is averaged over the 8 IMD 0.25° cells inside them |
 
-**Phase 1 package** (`phase1/`, Kerala-Phase1-v2, scored 13.5/15 after revision) holds the study decision and evidence:
+**Phase 1 package** (`phase1/`) holds the study decision and evidence:
 - `README.md` and `index.html`: the window (about 97.6 km², 11 × 9 km) and a dated event timeline from the Kerala memorandum, the PDNA and the CWC report. Kuttanad was already flooding in July. The 10–20 Aug radar gap is stated. Kakki releases were 488, 899, 443, 356 and 309 m³/s on 15–19 Aug.
 - `scenes.csv` and `footprints.geojson`: eight Copernicus Data Space Sentinel-1 products. These are the 22 Feb dry-season reference, 28 Jul, 9 Aug, 21 Aug descending and ascending, and both 27 Aug descending slices (92.55% and 7.36% of the window) plus the ascending pass. There is also one Sentinel-2B tile (43PFL, 22 Aug, 41% cloud).
 - `inventory.csv`: 28 datasets with source, dates, processing, terms and limits.
@@ -69,7 +69,7 @@ Phase 3 changed course on two of them. It used GEFSv12, opened message by messag
 | Sensitivity (one setting at a time) | 16.65–22.62 km² |
 | Agreement with Sentinel-2 change, 91,285 paired cells | P 0.812 · R 0.601 · F1 0.691 · IoU 0.527 |
 
-`verify.py` rebuilds the class rules, the area accounting and the agreement from the rasters, and runs synthetic cases. It passes. Phase 2 was scored 21/25.
+`verify.py` rebuilds the class rules, the area accounting and the agreement from the rasters, and runs synthetic cases. It passes.
 
 **Limits.** The 20.71 km² mixes 2018 flood water with seasonal and managed field water, because July was already wet and the paddy calendar floods fields every year. The agreement figures compare two sensors. They do not measure accuracy against a flood map, because no independent pixel-level reference map was available. The NRSC footprint and Vishnu et al. (2019) were used only qualitatively. Wind-roughened water and flooded vegetation can be missed.
 
@@ -87,7 +87,7 @@ Phase 3 changed course on two of them. It used GEFSv12, opened message by messag
 | Soil wetness (antecedent precipitation index, k = 0.9/day) | IMD basin rain | observations up to D−2 only |
 | River proxy (routed runoff index: gamma unit hydrograph with a 48 h mean, runoff coefficient API/(API + 100 mm)) | IMD up to D−2, plus bias-corrected GEFS from issue to valid | as above |
 | Forecast rain, log(1 + bias-corrected basin total) | GEFSv12 reforecast, 5 members | issue to valid |
-| Low elevation, JRC seasonality | GLO-30, JRC GSW (1984–2015) | static |
+| Low elevation, JRC seasonality | GLO-30, JRC GSW v1.3 (through 2020) | static |
 
 **Rolling origin.** Each forecast is trained only on labels whose radar ended at least 24 h before its issue time. Thresholds, seasonal baselines and the GEFS bias correction always come from 2015–17 only. `prediction/verify.py` checks this for every row.
 
@@ -112,7 +112,7 @@ Phase 3 changed course on two of them. It used GEFSv12, opened message by messag
 | 18 Aug 2018 | 25.1% | 24.9% | 24.4% | 23.2% | 22.0% | 21 Aug 00:00 | 11.5% | 48.5% (radar 00:41) |
 | 24 Aug 2018 | 51.8% | 51.0% | 49.3% | 46.8% | 44.1% | 27 Aug 00:00 | 32.5% | 69.4% (radar 00:40) |
 
-The model under-predicted how far the flood spread, but by less than persistence did. It placed the flood well. GEFS under-forecast the 72 h basin rain for the 13 Aug run about 2.8× (114 vs 315 mm). Quantile mapping, fitted on 2015–17, raised this only to 161 mm. Phase 3 was scored 21/30 in its first version. The revised version answers every review finding (`prediction/CHANGELOG.md`).
+The model under-predicted how far the flood spread, but by less than persistence did. It placed the flood well. GEFS under-forecast the 72 h basin rain for the 13 Aug run about 2.8× (114 vs 315 mm). Quantile mapping, fitted on 2015–17, raised this only to 161 mm.
 
 ## 4. Integrated demonstration (Phase 4)
 

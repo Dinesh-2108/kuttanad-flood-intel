@@ -16,7 +16,6 @@ Open **index.html** for the maps, charts and tables. It works offline. **REPORT.
 | data/cell-fractions.csv, cells.geojson, radar-qc.csv | Cell tables, cell geometry with static attributes, scene QC |
 | data/imd-basin.csv, gefs-basin.csv | Basin-mean and point rainfall. The GEFS rows carry their source URL and byte range |
 | data/occurrence.tif, elevation.tif, area.tif | JRC GSW occurrence, GLO-30 DEM and study mask on the Phase 2 grid |
-| legacy/ | The reviewed version's scripts, results and report, plus the original histogram and rain inputs |
 
 ## Run from the included data
 
