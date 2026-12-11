@@ -9,9 +9,7 @@ Open-data prototype that **detects** flooding from satellite radar and **predict
 | Final technical report | [REPORT.md](REPORT.md) |
 | Interactive demo (offline) | [outputs/dashboard.html](outputs/dashboard.html) |
 | Notebook walk-through (executed) | [demo.ipynb](demo.ipynb) |
-| Demo-video script and storyboard | [docs/DEMO_VIDEO_SCRIPT.md](docs/DEMO_VIDEO_SCRIPT.md) |
 | Getting the open datasets | [docs/DATA_ACCESS.md](docs/DATA_ACCESS.md) |
-| Submission checklist | [docs/SUBMISSION_CHECKLIST.md](docs/SUBMISSION_CHECKLIST.md) |
 
 ## Quick start (about 1 minute on a laptop CPU)
 
