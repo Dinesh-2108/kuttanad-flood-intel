@@ -136,6 +136,3 @@ cd ../prediction && python fetch_radar_grid.py && python fetch_basin_rain.py imd
 
 Contains modified Copernicus Sentinel data 2015–2019, processed by Microsoft Planetary Computer (Sentinel-1 RTC, Sentinel-2 L2A). Rainfall: IMD Pune 0.25° gridded rainfall (Pai et al. 2014). Forecast rain: NOAA/NCEP GEFSv12 reforecast (NOAA Open Data Dissemination on AWS). Water history: EC JRC Global Surface Water v1.3 (Pekel et al. 2016). Terrain: Copernicus DEM GLO-30, © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA. Basins: WWF HydroSHEDS HydroBASINS (Lehner and Grill 2013). Event context: CWC *Study Report: Kerala Floods of August 2018*. Check each provider's terms before redistributing extracts. No licence has been chosen for the code yet. The team should add one before making the repository public.
 
-## Independent validation
-
-The water-history raster used for historical forecasts includes observations through 2020. This affects evaluation of the 2018 and 2019 forecasts. See the [independent validation report](Kerala-Phase4-independent-validation.md) alongside the [technical report](REPORT.md).
