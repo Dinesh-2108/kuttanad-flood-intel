@@ -4,7 +4,9 @@ Kuttanad floods almost every year, and much of its farmland lies below sea level
 This prototype is for disaster management officials in Alappuzha district, Kerala.<br>
 It maps floodwater seen by satellite and estimates where flooding may occur up to 72 hours later.<br>
 On 21 August 2018, radar mapped **20.7 km² of potential new inundation**. A second satellite showed partial agreement.<br>
-![Satellite map of potential inundation in the Kuttanad study window on 21 August 2018](outputs/observed_flood_extent_wgs84.png)
+![Satellite map of potential inundation in the Kuttanad study window on 21 August 2018](https://dinesh-2108.github.io/kuttanad-flood-intel/outputs/observed_flood_extent_wgs84.png)
+
+[Open the full-size flood map](https://dinesh-2108.github.io/kuttanad-flood-intel/outputs/observed_flood_extent_wgs84.png)
 
 [Open the dashboard on GitHub Pages](https://dinesh-2108.github.io/kuttanad-flood-intel/outputs/dashboard.html)
 
