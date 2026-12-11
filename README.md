@@ -109,7 +109,7 @@ phase1/                Phase 1 package (Kerala-Phase1-v2): study area, event tim
 detection/             Phase 2 package (detect.py, verify.py, figures.py, prepare.py, download.mjs, inputs/, results/)
 prediction/            Phase 3 package (prepare_cells.py, forecast.py, present.py, verify.py, fetch_*.py, data/, results/)
 outputs/               Phase 4 products (regenerated on each run)
-docs/                  data access, demo-video script and storyboard, screenshots, submission checklist
+docs/                  data access, screenshots
 REPORT.md              final technical report (Phases 1–4)
 ```
 
