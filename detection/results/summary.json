@@ -1,0 +1,211 @@
+{
+  "aoi_km2": 97.147,
+  "valid_km2": 97.1319,
+  "unknown_inside_km2": 0.0151,
+  "VV_VH_thresholds_dB": [
+    -12.0,
+    -17.1
+  ],
+  "classes": [
+    {
+      "code": 0,
+      "label": "No dual-band event water signal",
+      "pixels": 473097,
+      "km2": 47.3097,
+      "percent_valid": 48.707
+    },
+    {
+      "code": 1,
+      "label": "Potential inundation relative to dry season",
+      "pixels": 207146,
+      "km2": 20.7146,
+      "percent_valid": 21.326
+    },
+    {
+      "code": 2,
+      "label": "Likely persistent or frequent water",
+      "pixels": 101398,
+      "km2": 10.1398,
+      "percent_valid": 10.439
+    },
+    {
+      "code": 3,
+      "label": "Other event water, change uncertain",
+      "pixels": 189678,
+      "km2": 18.9678,
+      "percent_valid": 19.528
+    }
+  ],
+  "event_water_km2": 49.8222,
+  "dry_composite_water_km2": 26.0424,
+  "recent_subset_km2": 6.0183,
+  "removed_small_km2": 0.2998,
+  "JRC_unknown_km2": 0.0,
+  "candidate_JRC_unknown_km2": 0.0,
+  "candidate_elevation_percentiles_10_50_90_m": [
+    -1.48,
+    -0.57,
+    1.65
+  ],
+  "dates": [
+    {
+      "date": "20180222",
+      "water_like_km2": 21.1376,
+      "overlap_with_final_candidates_km2": 3.31
+    },
+    {
+      "date": "20180330",
+      "water_like_km2": 27.7905,
+      "overlap_with_final_candidates_km2": 4.1574
+    },
+    {
+      "date": "20180423",
+      "water_like_km2": 29.6675,
+      "overlap_with_final_candidates_km2": 3.8239
+    },
+    {
+      "date": "20180728",
+      "water_like_km2": 36.0595,
+      "overlap_with_final_candidates_km2": 14.23
+    },
+    {
+      "date": "20180809",
+      "water_like_km2": 35.8901,
+      "overlap_with_final_candidates_km2": 14.1609
+    },
+    {
+      "date": "20180821",
+      "water_like_km2": 49.8222,
+      "overlap_with_final_candidates_km2": 20.7146
+    }
+  ],
+  "sensitivity": [
+    {
+      "test": "Primary",
+      "km2": 20.7146,
+      "difference_km2": 0.0
+    },
+    {
+      "test": "Darker event and baseline cutoffs",
+      "km2": 22.1747,
+      "difference_km2": 1.4601
+    },
+    {
+      "test": "Brighter event and baseline cutoffs",
+      "km2": 16.6523,
+      "difference_km2": -4.0623
+    },
+    {
+      "test": "Smaller required decrease",
+      "km2": 22.6159,
+      "difference_km2": 1.9013
+    },
+    {
+      "test": "Larger required decrease",
+      "km2": 17.4347,
+      "difference_km2": -3.2799
+    },
+    {
+      "test": "No patch filter",
+      "km2": 21.0144,
+      "difference_km2": 0.2998
+    },
+    {
+      "test": "Larger patches",
+      "km2": 20.4795,
+      "difference_km2": -0.2351
+    },
+    {
+      "test": "Frequent water at 80 percent",
+      "km2": 20.7146,
+      "difference_km2": 0.0
+    },
+    {
+      "test": "Radar only without JRC",
+      "km2": 20.7146,
+      "difference_km2": 0.0
+    }
+  ],
+  "optical": {
+    "complete_20m_cells": 242357,
+    "clear_counts": {
+      "20180223": 193631,
+      "20180330": 137070,
+      "20180424": 138871,
+      "20180822": 114499
+    },
+    "paired_cells": 91285,
+    "paired_km2": 36.514,
+    "paired_candidate_cells": 17014,
+    "total_candidate_cells": 54799,
+    "agreement": [
+      {
+        "comparison": "Expansion vs optical MNDWI 0",
+        "cells": 91285,
+        "both_positive": 13809,
+        "SAR_only": 3205,
+        "optical_only": 9165,
+        "both_negative": 65106,
+        "precision": 0.81163,
+        "recall": 0.60107,
+        "F1": 0.69066,
+        "IoU": 0.52748
+      },
+      {
+        "comparison": "Expansion vs optical MNDWI 0.1",
+        "cells": 91285,
+        "both_positive": 16328,
+        "SAR_only": 686,
+        "optical_only": 12242,
+        "both_negative": 62029,
+        "precision": 0.95968,
+        "recall": 0.57151,
+        "F1": 0.71639,
+        "IoU": 0.55811
+      },
+      {
+        "comparison": "Expansion vs optical MNDWI -0.1",
+        "cells": 91285,
+        "both_positive": 13303,
+        "SAR_only": 3711,
+        "optical_only": 8552,
+        "both_negative": 65719,
+        "precision": 0.78189,
+        "recall": 0.60869,
+        "F1": 0.6845,
+        "IoU": 0.52034
+      },
+      {
+        "comparison": "Event water only vs optical MNDWI 0",
+        "cells": 114499,
+        "both_positive": 68950,
+        "SAR_only": 126,
+        "optical_only": 5231,
+        "both_negative": 40192,
+        "precision": 0.99818,
+        "recall": 0.92948,
+        "F1": 0.96261,
+        "IoU": 0.92791
+      }
+    ]
+  },
+  "timing": {
+    "no_earlier_water_km2": 2.0944,
+    "both_stricter_tests_km2": 1.8891,
+    "any_dry_date_water_km2": 11.2913,
+    "no_July_or_9_Aug_water_km2": 5.9709
+  },
+  "coast": {
+    "proxy_valid_km2": 5.2243,
+    "persistent_overlap_km2": 5.2206,
+    "candidate_overlap_km2": 0.0
+  },
+  "follow_up": {
+    "comparable_window_km2": 97.1319,
+    "water_like_km2": 50.3105,
+    "candidate_observed_km2": 20.7146,
+    "still_water_like_km2": 20.1157,
+    "lost_signal_km2": 0.5989,
+    "candidate_unknown_km2": 0.0
+  }
+}

@@ -1,0 +1,5 @@
+code,label,pixels,km2,percent_valid
+0,No dual-band event water signal,473097,47.3097,48.707
+1,Potential inundation relative to dry season,207146,20.7146,21.326
+2,Likely persistent or frequent water,101398,10.1398,10.439
+3,"Other event water, change uncertain",189678,18.9678,19.528

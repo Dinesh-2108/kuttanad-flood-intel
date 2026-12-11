@@ -1,0 +1,5 @@
+comparison,cells,both_positive,SAR_only,optical_only,both_negative,precision,recall,F1,IoU
+Expansion vs optical MNDWI 0,91285,13809,3205,9165,65106,0.81163,0.60107,0.69066,0.52748
+Expansion vs optical MNDWI 0.1,91285,16328,686,12242,62029,0.95968,0.57151,0.71639,0.55811
+Expansion vs optical MNDWI -0.1,91285,13303,3711,8552,65719,0.78189,0.60869,0.6845,0.52034
+Event water only vs optical MNDWI 0,114499,68950,126,5231,40192,0.99818,0.92948,0.96261,0.92791

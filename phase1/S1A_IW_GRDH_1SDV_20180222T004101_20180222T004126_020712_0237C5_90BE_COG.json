@@ -1,0 +1,517 @@
+{
+  "id": "S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG",
+  "bbox": [
+    75.315742,
+    7.740618,
+    77.891266,
+    9.682923
+  ],
+  "type": "Feature",
+  "links": [
+    {
+      "rel": "collection",
+      "type": "application/json",
+      "href": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-1-grd"
+    },
+    {
+      "rel": "parent",
+      "type": "application/json",
+      "href": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-1-grd"
+    },
+    {
+      "rel": "root",
+      "type": "application/json",
+      "href": "https://stac.dataspace.copernicus.eu/v1/"
+    },
+    {
+      "rel": "self",
+      "type": "application/geo+json",
+      "href": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-1-grd/items/S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG"
+    },
+    {
+      "rel": "version-history",
+      "href": "https://trace.dataspace.copernicus.eu/api/v1/traces/name/S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE.zip",
+      "type": "application/json",
+      "title": "Product history record from the CDSE traceability service"
+    },
+    {
+      "rel": "enclosure",
+      "href": "s3://eodata/Sentinel-1/SAR/IW_GRDH_1S-COG/2018/02/22/S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/",
+      "type": "application/x-directory",
+      "title": "S3 path to source directory",
+      "auth:refs": [
+        "s3"
+      ],
+      "storage:refs": [
+        "cdse-s3",
+        "creodias-s3"
+      ]
+    }
+  ],
+  "assets": {
+    "vh": {
+      "href": "s3://eodata/Sentinel-1/SAR/IW_GRDH_1S-COG/2018/02/22/S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/measurement/s1a-iw-grd-vh-20180222t004101-20180222t004126-020712-0237c5-002-cog.tiff",
+      "roles": [
+        "data"
+      ],
+      "alternate": {
+        "https": {
+          "href": "https://zipper.dataspace.copernicus.eu/odata/v1/Products(cf7f1e55-344a-44d5-913d-2c5067163192)/Nodes(S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE)/Nodes(measurement)/Nodes(s1a-iw-grd-vh-20180222t004101-20180222t004126-020712-0237c5-002-cog.tiff)/$value",
+          "auth:refs": [
+            "oidc"
+          ],
+          "storage:refs": [],
+          "alternate:name": "HTTPS"
+        }
+      },
+      "auth:refs": [
+        "s3"
+      ],
+      "file:size": 436384061,
+      "proj:shape": [
+        25613,
+        16446
+      ],
+      "storage:refs": [
+        "cdse-s3",
+        "creodias-s3"
+      ],
+      "file:checksum": "16104030ce0c59d51f56125483a274e2ebec",
+      "alternate:name": "S3",
+      "file:local_path": "S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/measurement/s1a-iw-grd-vh-20180222t004101-20180222t004126-020712-0237c5-002-cog.tiff",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "VH: Vertical transmit, horizontal receive",
+      "nodata": 0,
+      "data_type": "uint16",
+      "proj:code": null,
+      "description": "Amplitude of vertically polarized signal received horizontally.",
+      "sar:polarizations": [
+        "VH"
+      ]
+    },
+    "vv": {
+      "href": "s3://eodata/Sentinel-1/SAR/IW_GRDH_1S-COG/2018/02/22/S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/measurement/s1a-iw-grd-vv-20180222t004101-20180222t004126-020712-0237c5-001-cog.tiff",
+      "roles": [
+        "data"
+      ],
+      "alternate": {
+        "https": {
+          "href": "https://zipper.dataspace.copernicus.eu/odata/v1/Products(cf7f1e55-344a-44d5-913d-2c5067163192)/Nodes(S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE)/Nodes(measurement)/Nodes(s1a-iw-grd-vv-20180222t004101-20180222t004126-020712-0237c5-001-cog.tiff)/$value",
+          "auth:refs": [
+            "oidc"
+          ],
+          "storage:refs": [],
+          "alternate:name": "HTTPS"
+        }
+      },
+      "auth:refs": [
+        "s3"
+      ],
+      "file:size": 500239857,
+      "proj:shape": [
+        25613,
+        16446
+      ],
+      "storage:refs": [
+        "cdse-s3",
+        "creodias-s3"
+      ],
+      "file:checksum": "1610921061d6a5bb7c26c554fe260942b7b2",
+      "alternate:name": "S3",
+      "file:local_path": "S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/measurement/s1a-iw-grd-vv-20180222t004101-20180222t004126-020712-0237c5-001-cog.tiff",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "VV: Vertical transmit, vertical receive",
+      "nodata": 0,
+      "data_type": "uint16",
+      "proj:code": null,
+      "description": "Amplitude of vertically polarized signal received vertically.",
+      "sar:polarizations": [
+        "VV"
+      ]
+    },
+    "Product": {
+      "href": "https://download.dataspace.copernicus.eu/odata/v1/Products(cf7f1e55-344a-44d5-913d-2c5067163192)/$value",
+      "roles": [
+        "data",
+        "metadata",
+        "archive"
+      ],
+      "auth:refs": [
+        "oidc"
+      ],
+      "file:size": 943271348,
+      "file:checksum": "d50110e0b021cb41c6bf5144c45d428927d1c9",
+      "file:local_path": "S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE.zip",
+      "type": "application/zip",
+      "title": "Zipped product"
+    },
+    "thumbnail": {
+      "href": "https://datahub.creodias.eu/odata/v1/Assets(bca3c92d-c431-4f43-98c7-30fe8f24e43b)/$value",
+      "alternate": {
+        "s3": {
+          "href": "s3://eodata/Sentinel-1/SAR/IW_GRDH_1S-COG/2018/02/22/S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/preview/thumbnail.png",
+          "auth:refs": [
+            "s3"
+          ],
+          "storage:refs": [
+            "cdse-s3",
+            "creodias-s3"
+          ],
+          "alternate:name": "S3"
+        }
+      },
+      "file:size": 84835,
+      "proj:shape": [
+        343,
+        343
+      ],
+      "file:checksum": "d50110908587f277f341c21fe9d15c0be832a4",
+      "file:local_path": "S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/preview/thumbnail.png",
+      "type": "image/png",
+      "roles": [
+        "thumbnail"
+      ],
+      "title": "Thumbnail",
+      "alternate:name": "HTTPS"
+    },
+    "safe_manifest": {
+      "href": "s3://eodata/Sentinel-1/SAR/IW_GRDH_1S-COG/2018/02/22/S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/manifest.safe",
+      "roles": [
+        "metadata"
+      ],
+      "alternate": {
+        "https": {
+          "href": "https://zipper.dataspace.copernicus.eu/odata/v1/Products(cf7f1e55-344a-44d5-913d-2c5067163192)/Nodes(S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE)/Nodes(manifest.safe)/$value",
+          "auth:refs": [
+            "oidc"
+          ],
+          "storage:refs": [],
+          "alternate:name": "HTTPS"
+        }
+      },
+      "auth:refs": [
+        "s3"
+      ],
+      "file:size": 22525,
+      "storage:refs": [
+        "cdse-s3",
+        "creodias-s3"
+      ],
+      "file:checksum": "d501101726a7515e620d9ac638460332c90a72",
+      "file:local_path": "S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/manifest.safe",
+      "type": "application/xml",
+      "title": "manifest.safe",
+      "alternate:name": "S3"
+    },
+    "schema-noise-vh": {
+      "href": "s3://eodata/Sentinel-1/SAR/IW_GRDH_1S-COG/2018/02/22/S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/annotation/calibration/noise-s1a-iw-grd-vh-20180222t004101-20180222t004126-020712-0237c5-002-cog.xml",
+      "alternate": {
+        "https": {
+          "href": "https://zipper.dataspace.copernicus.eu/odata/v1/Products(cf7f1e55-344a-44d5-913d-2c5067163192)/Nodes(S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE)/Nodes(annotation)/Nodes(calibration)/Nodes(noise-s1a-iw-grd-vh-20180222t004101-20180222t004126-020712-0237c5-002-cog.xml)/$value",
+          "auth:refs": [
+            "oidc"
+          ],
+          "storage:refs": [],
+          "alternate:name": "HTTPS"
+        }
+      },
+      "auth:refs": [
+        "s3"
+      ],
+      "file:size": 329004,
+      "storage:refs": [
+        "cdse-s3",
+        "creodias-s3"
+      ],
+      "file:checksum": "16105d7ef2474fbf5027509e2efcd6905b77",
+      "alternate:name": "S3",
+      "file:local_path": "S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/annotation/calibration/noise-s1a-iw-grd-vh-20180222t004101-20180222t004126-020712-0237c5-002-cog.xml",
+      "type": "application/xml",
+      "roles": [
+        "metadata"
+      ],
+      "title": "VH noise Schema",
+      "description": "Estimated thermal noise look-up tables.",
+      "sar:polarizations": [
+        "VH"
+      ]
+    },
+    "schema-noise-vv": {
+      "href": "s3://eodata/Sentinel-1/SAR/IW_GRDH_1S-COG/2018/02/22/S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/annotation/calibration/noise-s1a-iw-grd-vv-20180222t004101-20180222t004126-020712-0237c5-001-cog.xml",
+      "alternate": {
+        "https": {
+          "href": "https://zipper.dataspace.copernicus.eu/odata/v1/Products(cf7f1e55-344a-44d5-913d-2c5067163192)/Nodes(S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE)/Nodes(annotation)/Nodes(calibration)/Nodes(noise-s1a-iw-grd-vv-20180222t004101-20180222t004126-020712-0237c5-001-cog.xml)/$value",
+          "auth:refs": [
+            "oidc"
+          ],
+          "storage:refs": [],
+          "alternate:name": "HTTPS"
+        }
+      },
+      "auth:refs": [
+        "s3"
+      ],
+      "file:size": 329004,
+      "storage:refs": [
+        "cdse-s3",
+        "creodias-s3"
+      ],
+      "file:checksum": "1610ec2cebc634b35dfc746963747df77b3a",
+      "alternate:name": "S3",
+      "file:local_path": "S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/annotation/calibration/noise-s1a-iw-grd-vv-20180222t004101-20180222t004126-020712-0237c5-001-cog.xml",
+      "type": "application/xml",
+      "roles": [
+        "metadata"
+      ],
+      "title": "VV noise Schema",
+      "description": "Estimated thermal noise look-up tables.",
+      "sar:polarizations": [
+        "VV"
+      ]
+    },
+    "schema-product-vh": {
+      "href": "s3://eodata/Sentinel-1/SAR/IW_GRDH_1S-COG/2018/02/22/S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/annotation/s1a-iw-grd-vh-20180222t004101-20180222t004126-020712-0237c5-002-cog.xml",
+      "alternate": {
+        "https": {
+          "href": "https://zipper.dataspace.copernicus.eu/odata/v1/Products(cf7f1e55-344a-44d5-913d-2c5067163192)/Nodes(S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE)/Nodes(annotation)/Nodes(s1a-iw-grd-vh-20180222t004101-20180222t004126-020712-0237c5-002-cog.xml)/$value",
+          "auth:refs": [
+            "oidc"
+          ],
+          "storage:refs": [],
+          "alternate:name": "HTTPS"
+        }
+      },
+      "auth:refs": [
+        "s3"
+      ],
+      "file:size": 1646130,
+      "storage:refs": [
+        "cdse-s3",
+        "creodias-s3"
+      ],
+      "file:checksum": "16101f780267eb8c68b8e6d56921c4a633f0",
+      "alternate:name": "S3",
+      "file:local_path": "S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/annotation/s1a-iw-grd-vh-20180222t004101-20180222t004126-020712-0237c5-002-cog.xml",
+      "type": "application/xml",
+      "roles": [
+        "metadata"
+      ],
+      "title": "VH product Schema",
+      "description": "Main source of band's metadata, including: state of the platform during acquisition, image properties, Doppler information, geographic location, etc.",
+      "sar:polarizations": [
+        "VH"
+      ]
+    },
+    "schema-product-vv": {
+      "href": "s3://eodata/Sentinel-1/SAR/IW_GRDH_1S-COG/2018/02/22/S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/annotation/s1a-iw-grd-vv-20180222t004101-20180222t004126-020712-0237c5-001-cog.xml",
+      "alternate": {
+        "https": {
+          "href": "https://zipper.dataspace.copernicus.eu/odata/v1/Products(cf7f1e55-344a-44d5-913d-2c5067163192)/Nodes(S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE)/Nodes(annotation)/Nodes(s1a-iw-grd-vv-20180222t004101-20180222t004126-020712-0237c5-001-cog.xml)/$value",
+          "auth:refs": [
+            "oidc"
+          ],
+          "storage:refs": [],
+          "alternate:name": "HTTPS"
+        }
+      },
+      "auth:refs": [
+        "s3"
+      ],
+      "file:size": 1646154,
+      "storage:refs": [
+        "cdse-s3",
+        "creodias-s3"
+      ],
+      "file:checksum": "1610a87d1cccf81406019d76c744761dfcb9",
+      "alternate:name": "S3",
+      "file:local_path": "S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/annotation/s1a-iw-grd-vv-20180222t004101-20180222t004126-020712-0237c5-001-cog.xml",
+      "type": "application/xml",
+      "roles": [
+        "metadata"
+      ],
+      "title": "VV product Schema",
+      "description": "Main source of band's metadata, including: state of the platform during acquisition, image properties, Doppler information, geographic location, etc.",
+      "sar:polarizations": [
+        "VV"
+      ]
+    },
+    "schema-calibration-vh": {
+      "href": "s3://eodata/Sentinel-1/SAR/IW_GRDH_1S-COG/2018/02/22/S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/annotation/calibration/calibration-s1a-iw-grd-vh-20180222t004101-20180222t004126-020712-0237c5-002-cog.xml",
+      "alternate": {
+        "https": {
+          "href": "https://zipper.dataspace.copernicus.eu/odata/v1/Products(cf7f1e55-344a-44d5-913d-2c5067163192)/Nodes(S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE)/Nodes(annotation)/Nodes(calibration)/Nodes(calibration-s1a-iw-grd-vh-20180222t004101-20180222t004126-020712-0237c5-002-cog.xml)/$value",
+          "auth:refs": [
+            "oidc"
+          ],
+          "storage:refs": [],
+          "alternate:name": "HTTPS"
+        }
+      },
+      "auth:refs": [
+        "s3"
+      ],
+      "file:size": 1007005,
+      "storage:refs": [
+        "cdse-s3",
+        "creodias-s3"
+      ],
+      "file:checksum": "1610d7cd7b501c3e5c54d3282571a2ce1017",
+      "alternate:name": "S3",
+      "file:local_path": "S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/annotation/calibration/calibration-s1a-iw-grd-vh-20180222t004101-20180222t004126-020712-0237c5-002-cog.xml",
+      "type": "application/xml",
+      "roles": [
+        "metadata"
+      ],
+      "title": "VH calibration Schema",
+      "description": "Calibration metadata including calibration details and lookup tables for beta nought, sigma nought, gamma, and digital numbers used in absolute product calibration.",
+      "sar:polarizations": [
+        "VH"
+      ]
+    },
+    "schema-calibration-vv": {
+      "href": "s3://eodata/Sentinel-1/SAR/IW_GRDH_1S-COG/2018/02/22/S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/annotation/calibration/calibration-s1a-iw-grd-vv-20180222t004101-20180222t004126-020712-0237c5-001-cog.xml",
+      "alternate": {
+        "https": {
+          "href": "https://zipper.dataspace.copernicus.eu/odata/v1/Products(cf7f1e55-344a-44d5-913d-2c5067163192)/Nodes(S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE)/Nodes(annotation)/Nodes(calibration)/Nodes(calibration-s1a-iw-grd-vv-20180222t004101-20180222t004126-020712-0237c5-001-cog.xml)/$value",
+          "auth:refs": [
+            "oidc"
+          ],
+          "storage:refs": [],
+          "alternate:name": "HTTPS"
+        }
+      },
+      "auth:refs": [
+        "s3"
+      ],
+      "file:size": 1007005,
+      "storage:refs": [
+        "cdse-s3",
+        "creodias-s3"
+      ],
+      "file:checksum": "1610ffbd49d1a832ac3193f11c4b543e589a",
+      "alternate:name": "S3",
+      "file:local_path": "S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG.SAFE/annotation/calibration/calibration-s1a-iw-grd-vv-20180222t004101-20180222t004126-020712-0237c5-001-cog.xml",
+      "type": "application/xml",
+      "roles": [
+        "metadata"
+      ],
+      "title": "VV calibration Schema",
+      "description": "Calibration metadata including calibration details and lookup tables for beta nought, sigma nought, gamma, and digital numbers used in absolute product calibration.",
+      "sar:polarizations": [
+        "VV"
+      ]
+    }
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          77.592331,
+          7.740618
+        ],
+        [
+          75.315742,
+          8.201612
+        ],
+        [
+          75.605049,
+          9.682923
+        ],
+        [
+          77.891266,
+          9.226001
+        ],
+        [
+          77.592331,
+          7.740618
+        ]
+      ]
+    ]
+  },
+  "collection": "sentinel-1-grd",
+  "properties": {
+    "created": "2023-07-01T02:57:44.178645Z",
+    "expires": "9999-01-01T00:00:00.000000Z",
+    "updated": "2025-10-29T08:17:37.655023Z",
+    "datetime": "2018-02-22T00:41:01.475365Z",
+    "platform": "sentinel-1a",
+    "published": "2023-07-01T05:03:44.469164Z",
+    "instruments": [
+      "sar"
+    ],
+    "auth:schemes": {
+      "s3": {
+        "type": "s3"
+      },
+      "oidc": {
+        "type": "openIdConnect",
+        "openIdConnectUrl": "https://identity.dataspace.copernicus.eu/auth/realms/CDSE/.well-known/openid-configuration"
+      }
+    },
+    "end_datetime": "2018-02-22T00:41:26.009374Z",
+    "product:type": "IW_GRDH_1S",
+    "view:azimuth": 192.0027650639341,
+    "constellation": "sentinel-1",
+    "start_datetime": "2018-02-22T00:41:01.475365Z",
+    "sat:orbit_cycle": 132,
+    "sat:orbit_state": "descending",
+    "storage:schemes": {
+      "cdse-s3": {
+        "type": "custom-s3",
+        "title": "Copernicus Data Space Ecosystem S3",
+        "platform": "https://eodata.dataspace.copernicus.eu",
+        "description": "This endpoint provides access to EO data which is stored on the object storage of both CloudFerro Cloud and OpenTelekom Cloud (OTC). See the [documentation](https://documentation.dataspace.copernicus.eu/APIs/S3.html) for more information, including how to get credentials.",
+        "requester_pays": false
+      },
+      "creodias-s3": {
+        "type": "custom-s3",
+        "title": "CREODIAS S3",
+        "platform": "https://eodata.cloudferro.com",
+        "description": "Comprehensive Earth Observation Data (EODATA) archive offered by CREODIAS as a commercial part of CDSE, designed to provide users with access to a vast repository of satellite data without predefined quota limits.",
+        "requester_pays": true
+      }
+    },
+    "eopf:datatake_id": "145349",
+    "processing:level": "L1",
+    "sar:polarizations": [
+      "VV",
+      "VH"
+    ],
+    "processing:version": "01.00",
+    "product:timeliness": "PT24H",
+    "sar:frequency_band": "C",
+    "sat:absolute_orbit": 20712,
+    "sat:relative_orbit": 165,
+    "processing:datetime": "2023-07-01T04:59:37.368805Z",
+    "processing:facility": "Copernicus Data Space Ecosystem-CloudFerro",
+    "processing:software": {
+      "eometadatatool": "251021130925+dirty"
+    },
+    "sar:instrument_mode": "IW",
+    "eopf:origin_datetime": "2023-07-01T02:57:44.178645Z",
+    "sar:center_frequency": 5.405,
+    "view:incidence_angle": 39.16098811120063,
+    "sar:pixel_spacing_range": 10,
+    "sar:observation_direction": "right",
+    "sar:pixel_spacing_azimuth": 10,
+    "product:timeliness_category": "Fast-24h",
+    "eopf:instrument_configuration_id": 6,
+    "sat:platform_international_designator": "2014-016A"
+  },
+  "stac_extensions": [
+    "https://cs-si.github.io/eopf-stac-extension/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/authentication/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/processing/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/product/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/sar/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/sat/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/timestamps/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/view/v1.1.0/schema.json"
+  ],
+  "stac_version": "1.1.0"
+}

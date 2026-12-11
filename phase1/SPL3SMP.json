@@ -1,0 +1,147 @@
+{
+  "producer_granule_id": "SMAP_L3_SM_P_20180815_R19240_001.h5",
+  "boxes": [
+    "-85.0445023 -180 85.0445023 180"
+  ],
+  "time_start": "2018-08-15T00:00:00.000Z",
+  "updated": "2024-05-28T13:01:53.043Z",
+  "dataset_id": "SMAP L3 Radiometer Global Daily 36 km EASE-Grid Soil Moisture V009",
+  "data_center": "NSIDC_CPRD",
+  "title": "SMAP_L3_SM_P_20180815_R19240_001.h5",
+  "coordinate_system": "CARTESIAN",
+  "day_night_flag": "UNSPECIFIED",
+  "time_end": "2018-08-15T23:59:59.999Z",
+  "id": "G3040322455-NSIDC_CPRD",
+  "original_format": "UMM_JSON",
+  "granule_size": "36.22190189361572",
+  "browse_flag": false,
+  "collection_concept_id": "C2938664585-NSIDC_CPRD",
+  "online_access_flag": true,
+  "links": [
+    {
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+      "title": "Download SMAP_L3_SM_P_20180815_R19240_001.h5",
+      "hreflang": "en-US",
+      "href": "https://data.nsidc.earthdatacloud.nasa.gov/nsidc-cumulus-prod-protected/SMAP/SPL3SMP/009/2018/08/SMAP_L3_SM_P_20180815_R19240_001.h5"
+    },
+    {
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/metadata#",
+      "title": "Download SMAP_L3_SM_P_20180815_R19240_001.h5.iso.xml",
+      "hreflang": "en-US",
+      "href": "https://data.nsidc.earthdatacloud.nasa.gov/nsidc-cumulus-prod-public/SMAP/SPL3SMP/009/2018/08/SMAP_L3_SM_P_20180815_R19240_001.h5.iso.xml"
+    },
+    {
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/metadata#",
+      "title": "Download SMAP_L3_SM_P_20180815_R19240_001.qa",
+      "hreflang": "en-US",
+      "href": "https://data.nsidc.earthdatacloud.nasa.gov/nsidc-cumulus-prod-protected/SMAP/SPL3SMP/009/2018/08/SMAP_L3_SM_P_20180815_R19240_001.qa"
+    },
+    {
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/metadata#",
+      "title": "Download SMAP_L3_SM_P_20180815_R19240_001.h5.dmrpp",
+      "hreflang": "en-US",
+      "href": "https://data.nsidc.earthdatacloud.nasa.gov/nsidc-cumulus-prod-protected/SMAP/SPL3SMP/009/2018/08/SMAP_L3_SM_P_20180815_R19240_001.h5.dmrpp"
+    },
+    {
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/s3#",
+      "title": "This link provides direct download access via S3 to the granule",
+      "hreflang": "en-US",
+      "href": "s3://nsidc-cumulus-prod-protected/SMAP/SPL3SMP/009/2018/08/SMAP_L3_SM_P_20180815_R19240_001.h5"
+    },
+    {
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/metadata#",
+      "title": "This link provides direct download access via S3 to the granule",
+      "hreflang": "en-US",
+      "href": "s3://nsidc-cumulus-prod-public/SMAP/SPL3SMP/009/2018/08/SMAP_L3_SM_P_20180815_R19240_001.h5.iso.xml"
+    },
+    {
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/metadata#",
+      "title": "This link provides direct download access via S3 to the granule",
+      "hreflang": "en-US",
+      "href": "s3://nsidc-cumulus-prod-protected/SMAP/SPL3SMP/009/2018/08/SMAP_L3_SM_P_20180815_R19240_001.qa"
+    },
+    {
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/metadata#",
+      "title": "This link provides direct download access via S3 to the granule",
+      "hreflang": "en-US",
+      "href": "s3://nsidc-cumulus-prod-protected/SMAP/SPL3SMP/009/2018/08/SMAP_L3_SM_P_20180815_R19240_001.h5.dmrpp"
+    },
+    {
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/metadata#",
+      "title": "api endpoint to retrieve temporary credentials valid for same-region direct s3 access",
+      "hreflang": "en-US",
+      "href": "https://data.nsidc.earthdatacloud.nasa.gov/s3credentials"
+    },
+    {
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/service#",
+      "title": "OPeNDAP request URL",
+      "hreflang": "en-US",
+      "href": "https://opendap.earthdata.nasa.gov/collections/C2938664585-NSIDC_CPRD/granules/SMAP_L3_SM_P_20180815_R19240_001.h5"
+    },
+    {
+      "inherited": true,
+      "length": "0.0KB",
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+      "hreflang": "en-US",
+      "href": "https://search.earthdata.nasa.gov/search/granules?p=C2938664585-NSIDC_CPRD"
+    },
+    {
+      "inherited": true,
+      "length": "0.0KB",
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+      "hreflang": "en-US",
+      "href": "https://cmr.earthdata.nasa.gov/virtual-directory/collections/C2938664585-NSIDC_CPRD"
+    },
+    {
+      "inherited": true,
+      "length": "0.0KB",
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+      "hreflang": "en-US",
+      "href": "https://nsidc.org/data/data-access-tool/SPL3SMP/versions/9/"
+    },
+    {
+      "inherited": true,
+      "length": "0.0KB",
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+      "hreflang": "en-US",
+      "href": "https://appeears.earthdatacloud.nasa.gov/"
+    },
+    {
+      "inherited": true,
+      "length": "0.0KB",
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+      "hreflang": "en-US",
+      "href": "https://earthaccess.readthedocs.io/en/stable/"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/metadata#",
+      "hreflang": "en-US",
+      "href": "https://doi.org/10.5067/4XXOGX0OOW1S"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+      "hreflang": "en-US",
+      "href": "https://doi.org/10.5067/4XXOGX0OOW1S"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+      "hreflang": "en-US",
+      "href": "https://nsidc.org/sites/default/files/documents/user-guide/spl3smp-v009-userguide.pdf"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+      "hreflang": "en-US",
+      "href": "https://nsidc.org/sites/default/files/l2_sm_p_atbd_rev_g_final_oct2021_0.pdf"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+      "hreflang": "en-US",
+      "href": "https://nsidc.org/sites/default/files/d7255120smap20l3_sm_p20psd_version2080_final.pdf"
+    }
+  ]
+}

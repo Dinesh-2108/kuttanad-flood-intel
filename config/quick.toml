@@ -1,0 +1,17 @@
+# Example: integrate only, from the shipped Phase 2/3 results (no recomputation, ~10 s).
+[paths]
+phase1     = "phase1"
+detection  = "detection"
+prediction = "prediction"
+outputs    = "outputs"
+
+[run]
+snapshot_check = true
+detect         = false
+predict        = false
+
+[demo]
+highlight_issue_utc = "2018-08-18T00:00:00Z"
+highlight_lead_h    = 72
+probability_cutoff  = 0.5
+label = "EXPERIMENTAL research output - not an official flood warning"

@@ -1,0 +1,310 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG",
+        "source": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-1-grd/items/S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_90BE_COG"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.592331,
+              7.740618
+            ],
+            [
+              75.315742,
+              8.201612
+            ],
+            [
+              75.605049,
+              9.682923
+            ],
+            [
+              77.891266,
+              9.226001
+            ],
+            [
+              77.592331,
+              7.740618
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "S1A_IW_GRDH_1SDV_20180728T004108_20180728T004132_022987_027EB1_FA34_COG",
+        "source": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-1-grd/items/S1A_IW_GRDH_1SDV_20180728T004108_20180728T004132_022987_027EB1_FA34_COG"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.592445,
+              7.740836
+            ],
+            [
+              75.316109,
+              8.201716
+            ],
+            [
+              75.605217,
+              9.6824
+            ],
+            [
+              77.891182,
+              9.225589
+            ],
+            [
+              77.592445,
+              7.740836
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "S1A_IW_GRDH_1SDV_20180809T004108_20180809T004133_023162_02842B_084C_COG",
+        "source": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-1-grd/items/S1A_IW_GRDH_1SDV_20180809T004108_20180809T004133_023162_02842B_084C_COG"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.592491,
+              7.740529
+            ],
+            [
+              75.316063,
+              8.201427
+            ],
+            [
+              75.605255,
+              9.68256
+            ],
+            [
+              77.891312,
+              9.225733
+            ],
+            [
+              77.592491,
+              7.740529
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "S1A_IW_GRDH_1SDV_20180821T004109_20180821T004134_023337_0289D5_E39C_COG",
+        "source": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-1-grd/items/S1A_IW_GRDH_1SDV_20180821T004109_20180821T004134_023337_0289D5_E39C_COG"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.592087,
+              7.740325
+            ],
+            [
+              75.315765,
+              8.201252
+            ],
+            [
+              75.605011,
+              9.682473
+            ],
+            [
+              77.890968,
+              9.225616
+            ],
+            [
+              77.592087,
+              7.740325
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "S1A_IW_GRDH_1SDV_20180821T130631_20180821T130656_023345_028A0A_919F_COG",
+        "source": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-1-grd/items/S1A_IW_GRDH_1SDV_20180821T130631_20180821T130656_023345_028A0A_919F_COG"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.353172,
+              10.768214
+            ],
+            [
+              77.609879,
+              11.21317
+            ],
+            [
+              77.908615,
+              9.704872
+            ],
+            [
+              75.66333,
+              9.256021
+            ],
+            [
+              75.353172,
+              10.768214
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "S1B_IW_GRDH_1SDV_20180827T004000_20180827T004029_012441_016F10_FE60_COG",
+        "source": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-1-grd/items/S1B_IW_GRDH_1SDV_20180827T004000_20180827T004029_012441_016F10_FE60_COG"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.870399,
+              9.125238
+            ],
+            [
+              75.626778,
+              9.574143
+            ],
+            [
+              75.976471,
+              11.324258
+            ],
+            [
+              78.233414,
+              10.879843
+            ],
+            [
+              77.870399,
+              9.125238
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "S1B_IW_GRDH_1SDV_20180827T004029_20180827T004054_012441_016F10_8B3D_COG",
+        "source": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-1-grd/items/S1B_IW_GRDH_1SDV_20180827T004029_20180827T004054_012441_016F10_8B3D_COG"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.56572,
+              7.611631
+            ],
+            [
+              75.331627,
+              8.064587
+            ],
+            [
+              75.626755,
+              9.574053
+            ],
+            [
+              77.870377,
+              9.125149
+            ],
+            [
+              77.56572,
+              7.611631
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "S1B_IW_GRDH_1SDV_20180827T130533_20180827T130558_012449_016F4C_EA17_COG",
+        "source": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-1-grd/items/S1B_IW_GRDH_1SDV_20180827T130533_20180827T130558_012449_016F4C_EA17_COG"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.559074,
+              9.766992
+            ],
+            [
+              77.807602,
+              10.2144
+            ],
+            [
+              78.107788,
+              8.706112
+            ],
+            [
+              75.869614,
+              8.254756
+            ],
+            [
+              75.559074,
+              9.766992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "S2B_43PFL_20180822_1_L2A"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.13778498192703,
+              9.949463552113007
+            ],
+            [
+              75.91933264419777,
+              8.957149523621514
+            ],
+            [
+              76.90817439271339,
+              8.953372194950145
+            ],
+            [
+              76.91365039863074,
+              9.945924258820423
+            ],
+            [
+              76.13778498192703,
+              9.949463552113007
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

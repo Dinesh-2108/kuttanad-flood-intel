@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+cache/
+raw/
+node_modules/
+detection/raw/
+prediction/cache/
+.DS_Store
+outputs/run_log_*.txt

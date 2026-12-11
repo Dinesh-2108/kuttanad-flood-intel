@@ -1,0 +1,505 @@
+{
+  "target": {
+    "definition": "cell anomalous inundation: non-permanent radar water fraction >= reference same-season median + 20 pp and >= 2x max(median, 2%)",
+    "season_months": [
+      7,
+      11
+    ],
+    "reference_years": [
+      2015,
+      2016,
+      2017
+    ],
+    "test_years": [
+      2018,
+      2019
+    ],
+    "anomaly_threshold": 0.2,
+    "ratio_threshold": 2.0,
+    "assessed_cells": 80
+  },
+  "qc_failures": [
+    "2017-06-27",
+    "2017-09-19",
+    "2018-05-29",
+    "2018-06-10",
+    "2018-07-16",
+    "2019-10-21"
+  ],
+  "features": [
+    "cell_prior_anomaly",
+    "window_prior_anomaly",
+    "log_api",
+    "log_runoff_index",
+    "log_forecast_rain_bc",
+    "low_elevation",
+    "jrc_seasonality"
+  ],
+  "variants": {
+    "model": [
+      "cell_prior_anomaly",
+      "window_prior_anomaly",
+      "log_api",
+      "log_runoff_index",
+      "log_forecast_rain_bc",
+      "low_elevation",
+      "jrc_seasonality"
+    ],
+    "no_forecast_rain": [
+      "cell_prior_anomaly",
+      "window_prior_anomaly",
+      "log_api",
+      "log_runoff_obs_only",
+      "low_elevation",
+      "jrc_seasonality"
+    ],
+    "state_and_terrain": [
+      "cell_prior_anomaly",
+      "window_prior_anomaly",
+      "low_elevation",
+      "jrc_seasonality"
+    ],
+    "continuous_persistence": [
+      "cell_prior_anomaly"
+    ]
+  },
+  "coefficients_13aug2018_rolling": {
+    "intercept": -6.994240979341426,
+    "cell_prior_anomaly": 0.6322103629492728,
+    "window_prior_anomaly": 0.03006109100908808,
+    "log_api": 0.8304002580872344,
+    "log_runoff_index": 0.0,
+    "log_forecast_rain_bc": 0.030780337034390995,
+    "low_elevation": 2.0224374777166476,
+    "jrc_seasonality": 1.1368499914532737
+  },
+  "coefficients_reference_only": {
+    "intercept": -7.651135168733356,
+    "cell_prior_anomaly": 0.3299079680026668,
+    "window_prior_anomaly": 0.10390946427926565,
+    "log_api": 0.0,
+    "log_runoff_index": 0.0,
+    "log_forecast_rain_bc": 0.00805933346690051,
+    "low_elevation": 1.7435115258176006,
+    "jrc_seasonality": 1.8625733456147628
+  },
+  "metrics": {
+    "all_test": {
+      "n_cell_forecasts": 6000,
+      "n_label_dates": 25,
+      "observed_event_rate": 0.17,
+      "model": {
+        "brier": 0.08836052616900937,
+        "auc": 0.9042800614221592,
+        "brier_skill_vs_climatology": 0.3883366600651946
+      },
+      "no_forecast_rain": {
+        "brier": 0.08662658743061855,
+        "auc": 0.9068767225765808,
+        "brier_skill_vs_climatology": 0.40033960760239984
+      },
+      "state_and_terrain": {
+        "brier": 0.08246428844066524,
+        "auc": 0.9090024805102764,
+        "brier_skill_vs_climatology": 0.4291525381312703
+      },
+      "continuous_persistence": {
+        "brier": 0.07963128945487023,
+        "auc": 0.878396527285613,
+        "brier_skill_vs_climatology": 0.4487635759647124
+      },
+      "frozen_reference_model": {
+        "brier": 0.12491860395336363,
+        "auc": 0.9044099929128278,
+        "brier_skill_vs_climatology": 0.13526849797204854
+      },
+      "binary_persistence": {
+        "brier": 0.08197493795873408,
+        "auc": 0.7866238483345145,
+        "brier_skill_vs_climatology": 0.43253999815617117
+      },
+      "climatology": {
+        "brier": 0.14445941157504608,
+        "auc": 0.6560347271438696,
+        "brier_skill_vs_climatology": 0.0
+      },
+      "model_minus": {
+        "no_forecast_rain": {
+          "difference": 0.001733938738390825,
+          "ci95": [
+            -0.00024450367335791107,
+            0.005494463493161713
+          ],
+          "share_of_resamples_not_better": 0.78525
+        },
+        "state_and_terrain": {
+          "difference": 0.005896237728344134,
+          "ci95": [
+            -0.01677392851682589,
+            0.03560717358730252
+          ],
+          "share_of_resamples_not_better": 0.65175
+        },
+        "continuous_persistence": {
+          "difference": 0.008729236714139138,
+          "ci95": [
+            -0.019255967976533905,
+            0.04732994317080405
+          ],
+          "share_of_resamples_not_better": 0.667
+        },
+        "frozen_reference_model": {
+          "difference": -0.036558077784354256,
+          "ci95": [
+            -0.08889893842306287,
+            0.0003600095547480149
+          ],
+          "share_of_resamples_not_better": 0.027
+        },
+        "binary_persistence": {
+          "difference": 0.006385588210275295,
+          "ci95": [
+            -0.02926045184537441,
+            0.04927533869052052
+          ],
+          "share_of_resamples_not_better": 0.606
+        },
+        "climatology": {
+          "difference": -0.056098885406036705,
+          "ci95": [
+            -0.12587630378929557,
+            -0.011842821052396509
+          ],
+          "share_of_resamples_not_better": 0.00075
+        }
+      }
+    },
+    "test_2018": {
+      "n_cell_forecasts": 2400,
+      "n_label_dates": 10,
+      "observed_event_rate": 0.3725,
+      "model": {
+        "brier": 0.17522331255300883,
+        "auc": 0.8696667468827152,
+        "brier_skill_vs_climatology": 0.4318711795793866
+      },
+      "no_forecast_rain": {
+        "brier": 0.170881709853778,
+        "auc": 0.8722470297779799,
+        "brier_skill_vs_climatology": 0.44594801435845033
+      },
+      "state_and_terrain": {
+        "brier": 0.15592363265844164,
+        "auc": 0.8612997673734591,
+        "brier_skill_vs_climatology": 0.4944467821818018
+      },
+      "continuous_persistence": {
+        "brier": 0.14639215104874315,
+        "auc": 0.8696455787587903,
+        "brier_skill_vs_climatology": 0.5253508287089476
+      },
+      "frozen_reference_model": {
+        "brier": 0.27209876138585043,
+        "auc": 0.8843863917930069,
+        "brier_skill_vs_climatology": 0.11777065453384117
+      },
+      "binary_persistence": {
+        "brier": 0.15785897943688898,
+        "auc": 0.7977452605684644,
+        "brier_skill_vs_climatology": 0.48817178220420765
+      },
+      "climatology": {
+        "brier": 0.3084217984633881,
+        "auc": 0.8000648413059173,
+        "brier_skill_vs_climatology": 0.0
+      },
+      "model_minus": {
+        "no_forecast_rain": {
+          "difference": 0.004341602699230812,
+          "ci95": [
+            -0.0007148856225540814,
+            0.013573859664124605
+          ],
+          "share_of_resamples_not_better": 0.782
+        },
+        "state_and_terrain": {
+          "difference": 0.019299679894567184,
+          "ci95": [
+            -0.039759958916745664,
+            0.09291113781505846
+          ],
+          "share_of_resamples_not_better": 0.758
+        },
+        "continuous_persistence": {
+          "difference": 0.02883116150426568,
+          "ci95": [
+            -0.047215791631423525,
+            0.12030708232165238
+          ],
+          "share_of_resamples_not_better": 0.7815
+        },
+        "frozen_reference_model": {
+          "difference": -0.0968754488328416,
+          "ci95": [
+            -0.18001089577684146,
+            -0.03372406996403844
+          ],
+          "share_of_resamples_not_better": 0.00225
+        },
+        "binary_persistence": {
+          "difference": 0.017364333116119846,
+          "ci95": [
+            -0.07650056657679374,
+            0.12967542741960136
+          ],
+          "share_of_resamples_not_better": 0.66075
+        },
+        "climatology": {
+          "difference": -0.13319848591037925,
+          "ci95": [
+            -0.2464651924017428,
+            -0.08171681226896611
+          ],
+          "share_of_resamples_not_better": 0.0
+        }
+      }
+    },
+    "test_2019": {
+      "n_cell_forecasts": 3600,
+      "n_label_dates": 15,
+      "observed_event_rate": 0.035,
+      "model": {
+        "brier": 0.030452001913009702,
+        "auc": 0.8466910656029827,
+        "brier_skill_vs_climatology": 0.13368413973929127
+      },
+      "no_forecast_rain": {
+        "brier": 0.030456505815178912,
+        "auc": 0.8486534894134203,
+        "brier_skill_vs_climatology": 0.13355601017022722
+      },
+      "state_and_terrain": {
+        "brier": 0.03349139229548098,
+        "auc": 0.8807467719384818,
+        "brier_skill_vs_climatology": 0.04721783445727856
+      },
+      "continuous_persistence": {
+        "brier": 0.035124048392288276,
+        "auc": 0.7471728760588864,
+        "brier_skill_vs_climatology": 0.0007711057641727193
+      },
+      "frozen_reference_model": {
+        "brier": 0.02679849899837244,
+        "auc": 0.9020912721258144,
+        "brier_skill_vs_climatology": 0.237621067416509
+      },
+      "binary_persistence": {
+        "brier": 0.0313855769732975,
+        "auc": 0.6906612385886998,
+        "brier_skill_vs_climatology": 0.10712526575190828
+      },
+      "climatology": {
+        "brier": 0.035151153649484713,
+        "auc": 0.8322538860103627,
+        "brier_skill_vs_climatology": 0.0
+      },
+      "model_minus": {
+        "no_forecast_rain": {
+          "difference": -4.5039021692103165e-06,
+          "ci95": [
+            -0.00014857200409868274,
+            0.0002901546291233374
+          ],
+          "share_of_resamples_not_better": 0.64125
+        },
+        "state_and_terrain": {
+          "difference": -0.00303939038247128,
+          "ci95": [
+            -0.006521151610049515,
+            0.0009255514255529553
+          ],
+          "share_of_resamples_not_better": 0.275
+        },
+        "continuous_persistence": {
+          "difference": -0.004672046479278574,
+          "ci95": [
+            -0.009490978754735879,
+            0.0017362324551339558
+          ],
+          "share_of_resamples_not_better": 0.40925
+        },
+        "frozen_reference_model": {
+          "difference": 0.003653502914637261,
+          "ci95": [
+            -0.006916209334652204,
+            0.010453881839165105
+          ],
+          "share_of_resamples_not_better": 0.357
+        },
+        "binary_persistence": {
+          "difference": -0.0009335750602878015,
+          "ci95": [
+            -0.002397310925371089,
+            0.0018953744089844368
+          ],
+          "share_of_resamples_not_better": 0.46475
+        },
+        "climatology": {
+          "difference": -0.0046991517364750116,
+          "ci95": [
+            -0.018408540349141096,
+            0.0008087962946421575
+          ],
+          "share_of_resamples_not_better": 0.03325
+        }
+      }
+    },
+    "lead_24h": {
+      "model": {
+        "brier": 0.0876240830132328,
+        "auc": 0.901491849751949
+      },
+      "no_forecast_rain": {
+        "brier": 0.08608387751247458,
+        "auc": 0.9012420269312544
+      },
+      "state_and_terrain": {
+        "brier": 0.08246428844066524,
+        "auc": 0.9090024805102764
+      },
+      "continuous_persistence": {
+        "brier": 0.07963128945487025,
+        "auc": 0.878396527285613
+      },
+      "frozen_reference_model": {
+        "brier": 0.1249915435766454,
+        "auc": 0.9044649184975195
+      },
+      "binary_persistence": {
+        "brier": 0.08197493795873408,
+        "auc": 0.7866238483345145
+      },
+      "climatology": {
+        "brier": 0.14445941157504605,
+        "auc": 0.6560347271438696
+      },
+      "model_minus_continuous_persistence": {
+        "difference": 0.007992793558362549,
+        "ci95": [
+          -0.02055024943339772,
+          0.04651129256139554
+        ],
+        "share_of_resamples_not_better": 0.65075
+      },
+      "model_minus_no_forecast_rain": {
+        "difference": 0.0015402055007582155,
+        "ci95": [
+          -0.0005571795767549901,
+          0.005193056824941293
+        ],
+        "share_of_resamples_not_better": 0.7425
+      }
+    },
+    "lead_48h": {
+      "model": {
+        "brier": 0.08838647119523234,
+        "auc": 0.9051187101346563
+      },
+      "no_forecast_rain": {
+        "brier": 0.08633519392367128,
+        "auc": 0.9088394755492558
+      },
+      "state_and_terrain": {
+        "brier": 0.08246428844066524,
+        "auc": 0.9090024805102764
+      },
+      "continuous_persistence": {
+        "brier": 0.07963128945487025,
+        "auc": 0.878396527285613
+      },
+      "frozen_reference_model": {
+        "brier": 0.12492232322429311,
+        "auc": 0.9043462083628632
+      },
+      "binary_persistence": {
+        "brier": 0.08197493795873408,
+        "auc": 0.7866238483345145
+      },
+      "climatology": {
+        "brier": 0.14445941157504605,
+        "auc": 0.6560347271438696
+      },
+      "model_minus_continuous_persistence": {
+        "difference": 0.008755181740362092,
+        "ci95": [
+          -0.01917841904551538,
+          0.047403125054062974
+        ],
+        "share_of_resamples_not_better": 0.667
+      },
+      "model_minus_no_forecast_rain": {
+        "difference": 0.0020512772715610555,
+        "ci95": [
+          -8.711767426990883e-05,
+          0.006152645412005361
+        ],
+        "share_of_resamples_not_better": 0.9385
+      }
+    },
+    "lead_72h": {
+      "model": {
+        "brier": 0.08907102429856294,
+        "auc": 0.906566265060241
+      },
+      "no_forecast_rain": {
+        "brier": 0.08746069085570977,
+        "auc": 0.9112243090007087
+      },
+      "state_and_terrain": {
+        "brier": 0.08246428844066524,
+        "auc": 0.9090024805102764
+      },
+      "continuous_persistence": {
+        "brier": 0.07963128945487025,
+        "auc": 0.878396527285613
+      },
+      "frozen_reference_model": {
+        "brier": 0.12484194505915232,
+        "auc": 0.9044153082919915
+      },
+      "binary_persistence": {
+        "brier": 0.08197493795873408,
+        "auc": 0.7866238483345145
+      },
+      "climatology": {
+        "brier": 0.14445941157504605,
+        "auc": 0.6560347271438696
+      },
+      "model_minus_continuous_persistence": {
+        "difference": 0.00943973484369269,
+        "ci95": [
+          -0.01782102165361034,
+          0.04767076613554875
+        ],
+        "share_of_resamples_not_better": 0.68625
+      },
+      "model_minus_no_forecast_rain": {
+        "difference": 0.0016103334428531624,
+        "ci95": [
+          -0.00038595370554173145,
+          0.005328046710283195
+        ],
+        "share_of_resamples_not_better": 0.7785
+      }
+    },
+    "window_expected_share_MAE": {
+      "model": 0.09234861996020344,
+      "no_forecast_rain": 0.09057278806942673,
+      "state_and_terrain": 0.07897578896742855,
+      "continuous_persistence": 0.08257995796041469,
+      "frozen_reference_model": 0.12875979992723385,
+      "binary_persistence": 0.08259954790535072,
+      "climatology": 0.16584701926966636
+    }
+  }
+}

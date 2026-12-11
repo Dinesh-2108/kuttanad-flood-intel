@@ -1,0 +1,154 @@
+{
+  "producer_granule_id": "3B-HHR.MS.MRG.3IMERG.20180815-S000000-E002959.0000.V07B.HDF5",
+  "boxes": [
+    "-90 -180 90 180"
+  ],
+  "time_start": "2018-08-15T00:00:00.000Z",
+  "updated": "2023-12-26T16:37:19.000Z",
+  "dataset_id": "GPM IMERG Final Precipitation L3 Half Hourly 0.1 degree x 0.1 degree V07 (GPM_3IMERGHH)",
+  "data_center": "GES_DISC",
+  "title": "GPM_3IMERGHH.07:3B-HHR.MS.MRG.3IMERG.20180815-S000000-E002959.0000.V07B.HDF5",
+  "coordinate_system": "CARTESIAN",
+  "day_night_flag": "UNSPECIFIED",
+  "time_end": "2018-08-15T00:29:59.999Z",
+  "id": "G2827522013-GES_DISC",
+  "original_format": "ECHO10",
+  "granule_size": "7.584530830383301",
+  "browse_flag": false,
+  "collection_concept_id": "C2723754847-GES_DISC",
+  "online_access_flag": true,
+  "links": [
+    {
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+      "title": "Download 3B-HHR.MS.MRG.3IMERG.20180815-S000000-E002959.0000.V07B.HDF5",
+      "hreflang": "en-US",
+      "href": "https://data.gesdisc.earthdata.nasa.gov/data/GPM_L3/GPM_3IMERGHH.07/2018/227/3B-HHR.MS.MRG.3IMERG.20180815-S000000-E002959.0000.V07B.HDF5"
+    },
+    {
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/s3#",
+      "title": "This link provides direct download access via S3 to the granule",
+      "hreflang": "en-US",
+      "href": "s3://gesdisc-cumulus-prod-protected/GPM_L3/GPM_3IMERGHH.07/2018/227/3B-HHR.MS.MRG.3IMERG.20180815-S000000-E002959.0000.V07B.HDF5"
+    },
+    {
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/metadata#",
+      "title": "api endpoint to retrieve temporary credentials valid for same-region direct s3 access (VIEW RELATED INFORMATION)",
+      "hreflang": "en-US",
+      "href": "https://data.gesdisc.earthdata.nasa.gov/s3credentials"
+    },
+    {
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/service#",
+      "title": "OPeNDAP request URL (GET DATA : OPENDAP DATA)",
+      "hreflang": "en-US",
+      "href": "https://opendap.earthdata.nasa.gov/collections/C2723754847-GES_DISC/granules/GPM_3IMERGHH.07%3A3B-HHR.MS.MRG.3IMERG.20180815-S000000-E002959.0000.V07B.HDF5"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/metadata#",
+      "hreflang": "en-US",
+      "href": "https://www.earthdata.nasa.gov/data/catalog/ges-disc-gpm-3imerghh-07"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+      "hreflang": "en-US",
+      "href": "https://cmr.earthdata.nasa.gov/virtual-directory/collections/C2723754847-GES_DISC"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/service#",
+      "hreflang": "en-US",
+      "href": "https://cmr.earthdata.nasa.gov/virtual-directory/collections/C2723754847-GES_DISC/temporal"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+      "hreflang": "en-US",
+      "href": "https://search.earthdata.nasa.gov/search/granules?p=C2723754847-GES_DISC"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+      "hreflang": "en-US",
+      "href": "https://arthurhou.pps.eosdis.nasa.gov/Documents/IMERG_V07_ATBD_final.pdf"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+      "hreflang": "en-US",
+      "href": "https://arthurhou.pps.eosdis.nasa.gov/Documents/IMERG_TechnicalDocumentation_final.pdf"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+      "hreflang": "en-US",
+      "href": "https://docserver.gesdisc.eosdis.nasa.gov/public/project/GPM/IMERGV06_QI.pdf"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+      "hreflang": "en-US",
+      "href": "https://docserver.gesdisc.eosdis.nasa.gov/public/project/GPM/IMERGV06_TRMMera-caveats.pdf"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+      "hreflang": "en-US",
+      "href": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L3/doc/README.GPM.pdf"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+      "hreflang": "en-US",
+      "href": "https://gpm.nasa.gov/resources/documents/imerg-v07-release-notes"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+      "hreflang": "en-US",
+      "href": "https://gpmweb2https.pps.eosdis.nasa.gov/tsdis/AB/docs/gpm_anomalous.html"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/metadata#",
+      "hreflang": "en-US",
+      "href": "https://gpm.nasa.gov"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+      "hreflang": "en-US",
+      "href": "https://disc.gsfc.nasa.gov/information/tools?title=Hydrology%20Time%20Series"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+      "hreflang": "en-US",
+      "href": "https://journals.ametsoc.org/view/journals/apme/aop/JAMC-D-20-0253.1/JAMC-D-20-0253.1.xml"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+      "hreflang": "en-US",
+      "href": "https://journals.ametsoc.org/doi/full/10.1175/JAM2173.1"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+      "hreflang": "en-US",
+      "href": "http://journals.ametsoc.org/doi/10.1175/JHM-D-11-022.1"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/documentation#",
+      "hreflang": "en-US",
+      "href": "ftp://gpmweb2.pps.eosdis.nasa.gov/pub/GPMfilespec/filespec.GPM.pdf"
+    },
+    {
+      "inherited": true,
+      "rel": "http://esipfed.org/ns/fedsearch/1.1/data#",
+      "hreflang": "en-US",
+      "href": "https://www.earthdata.nasa.gov/data/tools/data-access-tool"
+    }
+  ]
+}

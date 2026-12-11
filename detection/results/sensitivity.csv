@@ -1,0 +1,10 @@
+test,km2,difference_km2
+Primary,20.7146,0.0
+Darker event and baseline cutoffs,22.1747,1.4601
+Brighter event and baseline cutoffs,16.6523,-4.0623
+Smaller required decrease,22.6159,1.9013
+Larger required decrease,17.4347,-3.2799
+No patch filter,21.0144,0.2998
+Larger patches,20.4795,-0.2351
+Frequent water at 80 percent,20.7146,0.0
+Radar only without JRC,20.7146,0.0

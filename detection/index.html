@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kuttanad | Satellite flood evidence</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1110px;padding:30px 4%;font:17px/1.55 system-ui;color:#172f42;background:#fafbf8}header{border-top:5px solid #146a71;padding-top:20px}small{color:#366367;letter-spacing:.09em;font-weight:700}h1{font: bold clamp(33px,5vw,56px)/1.08 Georgia;margin:16px 0}h2{margin-top:36px}a{color:#006674}section{display:flex;gap:16px;flex-wrap:wrap}section div{flex:1;min-width:175px;border-top:1px solid #b6cbcc;padding:12px 0}strong{display:block;font-size:30px}select,button{font:inherit;padding:7px;max-width:100%}label{display:block;font-weight:600}#frame{position:relative;background:white;border:1px solid #d0d9d6}img{width:100%;display:block}#left{position:absolute;inset:0;clip-path:inset(0 50% 0 0)}#line{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#18262c;box-shadow:0 0 0 1px white}input{width:100%;accent-color:#086971}#notes{font-size:15px}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:8px;border-bottom:1px solid #d5dada}footer{font-size:14px;margin-top:40px}summary{cursor:pointer;font-weight:bold;padding:12px 0}i{display:inline-block;width:13px;height:13px;margin:0 5px 0 10px;border:1px solid #758481}@media print{#viewer{display:none}details img{display:block}a{color:inherit}}
+</style>
+<header><small>KERALA &nbsp; / &nbsp; PHASE 2 &nbsp; / &nbsp; HISTORICAL OBSERVATIONS</small>
+<h1>Water expansion in Kuttanad</h1>
+<p>On 21 August 2018, Sentinel-1 showed <b>20.71 km² of potential inundation</b> relative to the February–April baseline. Flooding was already under way in July. The satellite missed the main rainfall period.</p></header>
+<section><div><strong>6.02 km²</strong>also changed markedly since 9 August</div><div><strong>2.09 km²</strong>showed no water signal on any of five earlier passes</div><div><strong>20.12 km²</strong>still looked like water on 27 August</div></section>
+<p>These subsets overlap. All refer to the same 20.71 km² candidate area.</p>
+<nav><a href="results/flood-map.png">Labelled map</a> · <a href="results/flood-extent.tif">GeoTIFF</a> · <a href="REPORT.md">Technical report</a> · <a href="README.md">Run instructions</a></nav>
+<div id="viewer"><h2>Compare observations</h2>
+<section><div><label for="a">Left layer</label><select id="a"></select></div><div><label for="b">Right layer</label><select id="b"></select></div></section>
+<div id="frame"><img id="right" src="views/extent.png" alt="Right comparison layer"><img id="left" src="views/baseline.png" alt="Left comparison layer"><div id="line"></div></div>
+<label for="split">Move the divider to reveal either layer</label><input id="split" type="range" min="0" max="100" value="50">
+<div id="notes" aria-live="polite"></div><p>Grid north is up. The image spans 12 km including the margin. The study boundary runs from 76.32° to 76.42° E and 9.42° to 9.50° N.</p></div>
+<h2>What the colours mean</h2>
+<img src="results/flood-map.png" alt="Potential inundation shown in orange, frequent water in blue and uncertain water in turquoise">
+<details><summary>Inspect all six Sentinel-1A dates</summary><img src="results/radar-dates.png" alt="Six dated radar images"></details>
+<h2>How well do the sensors agree?</h2>
+<p>Cloud screening and baseline availability left 36.51 km² for comparing changes. Sentinel-2 observed the area about 28 hours later. The scores measure agreement with an optical water-change rule. Independent flood accuracy remains unknown.</p>
+<table><tr><th>Precision</th><th>Recall</th><th>F1</th><th>IoU</th></tr><tr><td>0.812</td><td>0.601</td><td>0.691</td><td>0.527</td></tr></table>
+<img src="results/optical-check.png" alt="Cloudy Sentinel-2 imagery and paired comparison">
+<p>The two sensors agree more closely on where water was present than on where it was new. Managed fields, cloud shadows, seasonal water and different observation times complicate the comparison. Across the tested radar settings the mapped area ranged from 16.65 to 22.62 km².</p>
+<footer>Contains modified Copernicus Sentinel data (2018), processed through Microsoft Planetary Computer. Water history from EC JRC and Google. This experimental historical map cannot establish flood depth, damage or public warning status.</footer>
+<script>
+const $=id=>document.getElementById(id),rad='VV radar, black −25 dB to white 0 dB. Dark returns can include water.',opt='Sentinel-2 true colour with clouds visible.',orange='<i style="background:#d65815"></i>Orange marks the selected subset.'
+const layers=[['baseline','Dry-season median VV',rad],['extent','21 Aug · mapped classes',orange+' Blue marks frequent water, slate its coastal component, turquoise uncertain water and grey no dual-band signal.'],...['0222','0330','0423','0728','0809','0821'].map((x,i)=>['2018'+x,['22 Feb','30 Mar','23 Apr','28 Jul','9 Aug','21 Aug'][i]+' · radar',rad]),['post','27 Aug · radar mosaic',rad],['recent','Change since 9 Aug',orange],['first','First observed on 21 Aug',orange],['follow','27 Aug · candidate follow-up','Teal still looks like water. Gold lost the signal. White lies outside the comparison.'],...['0223','0330','0424','0822'].map((x,i)=>['2018'+x+'rgb',['23 Feb','30 Mar','24 Apr','22 Aug'][i]+' · optical',opt]),['comparison','Optical agreement','Teal means both, orange radar only, purple optical only, grey neither and white unassessed.']]
+function update(){let a=layers[$('a').selectedIndex],b=layers[$('b').selectedIndex];$('left').src='views/'+a[0]+'.png';$('right').src='views/'+b[0]+'.png';$('notes').innerHTML='<b>Left</b> '+a[2]+'<br><b>Right</b> '+b[2]}
+for(let id of ['a','b']){for(let item of layers)$(id).add(new Option(item[1],item[0]));$(id).onchange=update}
+$('b').selectedIndex=1;update();$('split').oninput=e=>{let n=e.target.value;$('left').style.clipPath='inset(0 '+(100-n)+'% 0 0)';$('line').style.left=n+'%'}
+</script></html>

@@ -1,0 +1,33 @@
+{
+  "type": "Feature",
+  "properties": {
+    "name": "Kuttanad study window"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          76.32,
+          9.42
+        ],
+        [
+          76.42,
+          9.42
+        ],
+        [
+          76.42,
+          9.5
+        ],
+        [
+          76.32,
+          9.5
+        ],
+        [
+          76.32,
+          9.42
+        ]
+      ]
+    ]
+  }
+}

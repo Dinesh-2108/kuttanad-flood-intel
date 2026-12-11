@@ -1,0 +1,7 @@
+-r requirements.txt
+# to execute demo.ipynb headless (nbclient) or open it in JupyterLab
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.4.0
+jupyter_client==8.10.0
+jupyterlab==4.6.7

@@ -1,0 +1,37 @@
+{
+  "status": "EXPERIMENTAL research output - not an official flood warning",
+  "observed_layers": 29,
+  "predicted_layers": 20,
+  "predicted_cell_rows": 1600,
+  "forecast_cycles": [
+    "2018-08-13T00:00:00Z",
+    "2018-08-17T00:00:00Z",
+    "2018-08-18T00:00:00Z",
+    "2018-08-24T00:00:00Z"
+  ],
+  "leads_h": [
+    6,
+    12,
+    24,
+    48,
+    72
+  ],
+  "detection_candidate_km2": 20.7146,
+  "held_out_brier": {
+    "model": 0.08836052616900937,
+    "persistence": 0.07963128945487023,
+    "climatology": 0.14445941157504608
+  },
+  "model_minus_persistence_ci95": [
+    -0.019255967976533905,
+    0.04732994317080405
+  ],
+  "figures": [
+    "outputs/figures/01_study_area.png",
+    "outputs/figures/02_inputs_timeline.png",
+    "outputs/figures/03_observed_layers.png",
+    "outputs/figures/04_predicted_layers.png",
+    "outputs/figures/05_observed_vs_predicted.png",
+    "outputs/figures/06_skill_summary.png"
+  ]
+}

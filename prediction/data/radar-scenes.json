@@ -1,0 +1,1038 @@
+{
+  "2015-02-26": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20150226T004032_20150226T004057_004787_005F2A_rtc",
+      "start": "2015-02-26T00:40:32.397000Z",
+      "end": "2015-02-26T00:40:57.396356Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20150226T004032_20150226T004057_004787_005F2A_rtc"
+    }
+  ],
+  "2015-07-08": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20150708T004033_20150708T004058_006712_008FBC_rtc",
+      "start": "2015-07-08T00:40:33.287440Z",
+      "end": "2015-07-08T00:40:58.286168Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20150708T004033_20150708T004058_006712_008FBC_rtc"
+    }
+  ],
+  "2015-07-20": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20150720T004034_20150720T004059_006887_0094CF_rtc",
+      "start": "2015-07-20T00:40:34.329949Z",
+      "end": "2015-07-20T00:40:59.328913Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20150720T004034_20150720T004059_006887_0094CF_rtc"
+    }
+  ],
+  "2015-08-13": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20150813T004035_20150813T004100_007237_009E7C_rtc",
+      "start": "2015-08-13T00:40:35.648868Z",
+      "end": "2015-08-13T00:41:00.647692Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20150813T004035_20150813T004100_007237_009E7C_rtc"
+    }
+  ],
+  "2015-09-06": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20150906T004036_20150906T004101_007587_00A80B_rtc",
+      "start": "2015-09-06T00:40:36.726439Z",
+      "end": "2015-09-06T00:41:01.725253Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20150906T004036_20150906T004101_007587_00A80B_rtc"
+    }
+  ],
+  "2015-09-30": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20150930T004037_20150930T004102_007937_00B16B_rtc",
+      "start": "2015-09-30T00:40:37.315992Z",
+      "end": "2015-09-30T00:41:02.314889Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20150930T004037_20150930T004102_007937_00B16B_rtc"
+    }
+  ],
+  "2015-10-12": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20151012T004037_20151012T004102_008112_00B606_rtc",
+      "start": "2015-10-12T00:40:37.579230Z",
+      "end": "2015-10-12T00:41:02.578193Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20151012T004037_20151012T004102_008112_00B606_rtc"
+    }
+  ],
+  "2015-11-05": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20151105T004037_20151105T004102_008462_00BF68_rtc",
+      "start": "2015-11-05T00:40:37.268015Z",
+      "end": "2015-11-05T00:41:02.265631Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20151105T004037_20151105T004102_008462_00BF68_rtc"
+    }
+  ],
+  "2015-11-17": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20151117T004048_20151117T004113_008637_00C457_rtc",
+      "start": "2015-11-17T00:40:48.926247Z",
+      "end": "2015-11-17T00:41:13.773441Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20151117T004048_20151117T004113_008637_00C457_rtc"
+    }
+  ],
+  "2015-11-29": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20151129T004048_20151129T004113_008812_00C92C_rtc",
+      "start": "2015-11-29T00:40:48.700175Z",
+      "end": "2015-11-29T00:41:13.428332Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20151129T004048_20151129T004113_008812_00C92C_rtc"
+    }
+  ],
+  "2015-12-23": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20151223T004047_20151223T004112_009162_00D2F9_rtc",
+      "start": "2015-12-23T00:40:47.778388Z",
+      "end": "2015-12-23T00:41:12.479924Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20151223T004047_20151223T004112_009162_00D2F9_rtc"
+    }
+  ],
+  "2016-01-04": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20160104T004047_20160104T004112_009337_00D7FB_rtc",
+      "start": "2016-01-04T00:40:47.463541Z",
+      "end": "2016-01-04T00:41:12.184165Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20160104T004047_20160104T004112_009337_00D7FB_rtc"
+    }
+  ],
+  "2016-01-16": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20160116T004046_20160116T004111_009512_00DCF8_rtc",
+      "start": "2016-01-16T00:40:46.969964Z",
+      "end": "2016-01-16T00:41:11.686108Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20160116T004046_20160116T004111_009512_00DCF8_rtc"
+    }
+  ],
+  "2016-02-09": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20160209T004046_20160209T004111_009862_00E721_rtc",
+      "start": "2016-02-09T00:40:46.384339Z",
+      "end": "2016-02-09T00:41:11.109428Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20160209T004046_20160209T004111_009862_00E721_rtc"
+    }
+  ],
+  "2016-02-21": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20160221T004046_20160221T004111_010037_00EC5D_rtc",
+      "start": "2016-02-21T00:40:46.379427Z",
+      "end": "2016-02-21T00:41:11.098510Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20160221T004046_20160221T004111_010037_00EC5D_rtc"
+    }
+  ],
+  "2016-05-15": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20160515T004051_20160515T004116_011262_0110CB_rtc",
+      "start": "2016-05-15T00:40:51.916466Z",
+      "end": "2016-05-15T00:41:16.637749Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20160515T004051_20160515T004116_011262_0110CB_rtc"
+    }
+  ],
+  "2016-05-27": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20160527T004052_20160527T004117_011437_011690_rtc",
+      "start": "2016-05-27T00:40:52.461340Z",
+      "end": "2016-05-27T00:41:17.190051Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20160527T004052_20160527T004117_011437_011690_rtc"
+    }
+  ],
+  "2016-06-08": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20160608T004053_20160608T004117_011612_011C10_rtc",
+      "start": "2016-06-08T00:40:53.192210Z",
+      "end": "2016-06-08T00:41:17.922360Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20160608T004053_20160608T004117_011612_011C10_rtc"
+    }
+  ],
+  "2016-07-02": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20160702T004054_20160702T004119_011962_012720_rtc",
+      "start": "2016-07-02T00:40:54.610872Z",
+      "end": "2016-07-02T00:41:19.338208Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20160702T004054_20160702T004119_011962_012720_rtc"
+    }
+  ],
+  "2016-07-14": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20160714T004035_20160714T004100_012137_012CE3_rtc",
+      "start": "2016-07-14T00:40:35.753188Z",
+      "end": "2016-07-14T00:41:00.752268Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20160714T004035_20160714T004100_012137_012CE3_rtc"
+    }
+  ],
+  "2016-07-26": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20160726T004036_20160726T004101_012312_01328D_rtc",
+      "start": "2016-07-26T00:40:36.560525Z",
+      "end": "2016-07-26T00:41:01.559550Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20160726T004036_20160726T004101_012312_01328D_rtc"
+    }
+  ],
+  "2016-08-07": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20160807T004037_20160807T004102_012487_01386A_rtc",
+      "start": "2016-08-07T00:40:37.369889Z",
+      "end": "2016-08-07T00:41:02.368814Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20160807T004037_20160807T004102_012487_01386A_rtc"
+    }
+  ],
+  "2016-08-19": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20160819T004037_20160819T004102_012662_013E28_rtc",
+      "start": "2016-08-19T00:40:37.932900Z",
+      "end": "2016-08-19T00:41:02.931981Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20160819T004037_20160819T004102_012662_013E28_rtc"
+    }
+  ],
+  "2016-08-31": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20160831T004038_20160831T004103_012837_014416_rtc",
+      "start": "2016-08-31T00:40:38.247755Z",
+      "end": "2016-08-31T00:41:03.246770Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20160831T004038_20160831T004103_012837_014416_rtc"
+    }
+  ],
+  "2016-09-12": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20160912T004038_20160912T004103_013012_0149B4_rtc",
+      "start": "2016-09-12T00:40:38.845932Z",
+      "end": "2016-09-12T00:41:03.844957Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20160912T004038_20160912T004103_013012_0149B4_rtc"
+    }
+  ],
+  "2016-09-24": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20160924T004039_20160924T004104_013187_014F8B_rtc",
+      "start": "2016-09-24T00:40:39.287033Z",
+      "end": "2016-09-24T00:41:04.286156Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20160924T004039_20160924T004104_013187_014F8B_rtc"
+    }
+  ],
+  "2016-10-06": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20161006T004057_20161006T004120_013362_015508_rtc",
+      "start": "2016-10-06T00:40:57.215304Z",
+      "end": "2016-10-06T00:41:20.569525Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20161006T004057_20161006T004120_013362_015508_rtc"
+    }
+  ],
+  "2016-10-18": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20161018T004057_20161018T004120_013537_015AA2_rtc",
+      "start": "2016-10-18T00:40:57.253104Z",
+      "end": "2016-10-18T00:41:20.598373Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20161018T004057_20161018T004120_013537_015AA2_rtc"
+    }
+  ],
+  "2016-10-30": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20161030T004057_20161030T004120_013712_015FF9_rtc",
+      "start": "2016-10-30T00:40:57.428520Z",
+      "end": "2016-10-30T00:41:20.764882Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20161030T004057_20161030T004120_013712_015FF9_rtc"
+    }
+  ],
+  "2016-11-11": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20161111T004057_20161111T004120_013887_01658E_rtc",
+      "start": "2016-11-11T00:40:57.179281Z",
+      "end": "2016-11-11T00:41:20.499269Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20161111T004057_20161111T004120_013887_01658E_rtc"
+    }
+  ],
+  "2016-11-23": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20161123T004057_20161123T004120_014062_016AD6_rtc",
+      "start": "2016-11-23T00:40:57.025987Z",
+      "end": "2016-11-23T00:41:20.372788Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20161123T004057_20161123T004120_014062_016AD6_rtc"
+    }
+  ],
+  "2016-12-05": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20161205T004056_20161205T004119_014237_017055_rtc",
+      "start": "2016-12-05T00:40:56.645621Z",
+      "end": "2016-12-05T00:41:19.987971Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20161205T004056_20161205T004119_014237_017055_rtc"
+    }
+  ],
+  "2016-12-17": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20161217T004056_20161217T004119_014412_0175D7_rtc",
+      "start": "2016-12-17T00:40:56.159051Z",
+      "end": "2016-12-17T00:41:19.489459Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20161217T004056_20161217T004119_014412_0175D7_rtc"
+    }
+  ],
+  "2016-12-29": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20161229T004055_20161229T004119_014587_017B51_rtc",
+      "start": "2016-12-29T00:40:55.861485Z",
+      "end": "2016-12-29T00:41:19.184470Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20161229T004055_20161229T004119_014587_017B51_rtc"
+    }
+  ],
+  "2017-01-10": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20170110T004054_20170110T004117_014762_018091_rtc",
+      "start": "2017-01-10T00:40:54.298153Z",
+      "end": "2017-01-10T00:41:17.636024Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20170110T004054_20170110T004117_014762_018091_rtc"
+    }
+  ],
+  "2017-01-22": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20170122T004053_20170122T004117_014937_018614_rtc",
+      "start": "2017-01-22T00:40:53.912822Z",
+      "end": "2017-01-22T00:41:17.244713Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20170122T004053_20170122T004117_014937_018614_rtc"
+    }
+  ],
+  "2017-02-03": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20170203T004053_20170203T004117_015112_018B56_rtc",
+      "start": "2017-02-03T00:40:53.684433Z",
+      "end": "2017-02-03T00:41:17.019331Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20170203T004053_20170203T004117_015112_018B56_rtc"
+    }
+  ],
+  "2017-02-27": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20170227T004052_20170227T004122_015462_019637_rtc",
+      "start": "2017-02-27T00:40:52.117371Z",
+      "end": "2017-02-27T00:41:22.165324Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20170227T004052_20170227T004122_015462_019637_rtc"
+    }
+  ],
+  "2017-03-11": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20170311T004055_20170311T004119_015637_019B84_rtc",
+      "start": "2017-03-11T00:40:55.029311Z",
+      "end": "2017-03-11T00:41:19.566185Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20170311T004055_20170311T004119_015637_019B84_rtc"
+    }
+  ],
+  "2017-03-23": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20170323T004055_20170323T004119_015812_01A0B8_rtc",
+      "start": "2017-03-23T00:40:55.174293Z",
+      "end": "2017-03-23T00:41:19.714065Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20170323T004055_20170323T004119_015812_01A0B8_rtc"
+    }
+  ],
+  "2017-04-16": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20170416T004056_20170416T004120_016162_01AB45_rtc",
+      "start": "2017-04-16T00:40:56.222422Z",
+      "end": "2017-04-16T00:41:20.754866Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20170416T004056_20170416T004120_016162_01AB45_rtc"
+    }
+  ],
+  "2017-04-28": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20170428T004056_20170428T004121_016337_01B095_rtc",
+      "start": "2017-04-28T00:40:56.574639Z",
+      "end": "2017-04-28T00:41:21.096605Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20170428T004056_20170428T004121_016337_01B095_rtc"
+    }
+  ],
+  "2017-05-10": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20170510T004057_20170510T004121_016512_01B5EC_rtc",
+      "start": "2017-05-10T00:40:57.432217Z",
+      "end": "2017-05-10T00:41:21.954235Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20170510T004057_20170510T004121_016512_01B5EC_rtc"
+    }
+  ],
+  "2017-05-22": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20170522T004057_20170522T004122_016687_01BB45_rtc",
+      "start": "2017-05-22T00:40:57.972920Z",
+      "end": "2017-05-22T00:41:22.497869Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20170522T004057_20170522T004122_016687_01BB45_rtc"
+    }
+  ],
+  "2017-06-03": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20170603T004058_20170603T004123_016862_01C0AC_rtc",
+      "start": "2017-06-03T00:40:58.736031Z",
+      "end": "2017-06-03T00:41:23.256584Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20170603T004058_20170603T004123_016862_01C0AC_rtc"
+    }
+  ],
+  "2017-06-15": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20170615T004059_20170615T004123_017037_01C617_rtc",
+      "start": "2017-06-15T00:40:59.366624Z",
+      "end": "2017-06-15T00:41:23.894577Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20170615T004059_20170615T004123_017037_01C617_rtc"
+    }
+  ],
+  "2017-06-27": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20170627T004100_20170627T004124_017212_01CB6C_rtc",
+      "start": "2017-06-27T00:41:00.180026Z",
+      "end": "2017-06-27T00:41:24.713961Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20170627T004100_20170627T004124_017212_01CB6C_rtc"
+    }
+  ],
+  "2017-07-09": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20170709T004047_20170709T004112_017387_01D0AC_rtc",
+      "start": "2017-07-09T00:40:47.923335Z",
+      "end": "2017-07-09T00:41:12.921787Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20170709T004047_20170709T004112_017387_01D0AC_rtc"
+    }
+  ],
+  "2017-07-21": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20170721T004101_20170721T004125_017562_01D603_rtc",
+      "start": "2017-07-21T00:41:01.380068Z",
+      "end": "2017-07-21T00:41:25.906599Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20170721T004101_20170721T004125_017562_01D603_rtc"
+    }
+  ],
+  "2017-08-02": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20170802T004049_20170802T004114_017737_01DB61_rtc",
+      "start": "2017-08-02T00:40:49.258541Z",
+      "end": "2017-08-02T00:41:14.255804Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20170802T004049_20170802T004114_017737_01DB61_rtc"
+    }
+  ],
+  "2017-08-14": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20170814T004102_20170814T004127_017912_01E0AC_rtc",
+      "start": "2017-08-14T00:41:02.818001Z",
+      "end": "2017-08-14T00:41:27.360858Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20170814T004102_20170814T004127_017912_01E0AC_rtc"
+    }
+  ],
+  "2017-08-26": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20170826T004103_20170826T004127_018087_01E5FC_rtc",
+      "start": "2017-08-26T00:41:03.433335Z",
+      "end": "2017-08-26T00:41:27.964371Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20170826T004103_20170826T004127_018087_01E5FC_rtc"
+    }
+  ],
+  "2017-09-07": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20170907T004103_20170907T004128_018262_01EB4C_rtc",
+      "start": "2017-09-07T00:41:03.754102Z",
+      "end": "2017-09-07T00:41:28.288144Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20170907T004103_20170907T004128_018262_01EB4C_rtc"
+    }
+  ],
+  "2017-09-19": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20170919T004104_20170919T004128_018437_01F0B3_rtc",
+      "start": "2017-09-19T00:41:04.327573Z",
+      "end": "2017-09-19T00:41:28.849660Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20170919T004104_20170919T004128_018437_01F0B3_rtc"
+    }
+  ],
+  "2017-10-01": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20171001T004104_20171001T004129_018612_01F619_rtc",
+      "start": "2017-10-01T00:41:04.594725Z",
+      "end": "2017-10-01T00:41:29.152622Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20171001T004104_20171001T004129_018612_01F619_rtc"
+    }
+  ],
+  "2017-10-13": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20171013T004104_20171013T004129_018787_01FB69_rtc",
+      "start": "2017-10-13T00:41:04.793731Z",
+      "end": "2017-10-13T00:41:29.341241Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20171013T004104_20171013T004129_018787_01FB69_rtc"
+    }
+  ],
+  "2017-10-25": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20171025T004104_20171025T004129_018962_0200C1_rtc",
+      "start": "2017-10-25T00:41:04.879353Z",
+      "end": "2017-10-25T00:41:29.405992Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20171025T004104_20171025T004129_018962_0200C1_rtc"
+    }
+  ],
+  "2017-11-06": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20171106T004104_20171106T004129_019137_020623_rtc",
+      "start": "2017-11-06T00:41:04.715474Z",
+      "end": "2017-11-06T00:41:29.233161Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20171106T004104_20171106T004129_019137_020623_rtc"
+    }
+  ],
+  "2017-11-18": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20171118T004104_20171118T004129_019312_020B96_rtc",
+      "start": "2017-11-18T00:41:04.495774Z",
+      "end": "2017-11-18T00:41:29.001538Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20171118T004104_20171118T004129_019312_020B96_rtc"
+    }
+  ],
+  "2017-11-30": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20171130T004104_20171130T004128_019487_021117_rtc",
+      "start": "2017-11-30T00:41:04.222640Z",
+      "end": "2017-11-30T00:41:28.764244Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20171130T004104_20171130T004128_019487_021117_rtc"
+    }
+  ],
+  "2017-12-12": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20171212T004103_20171212T004128_019662_021693_rtc",
+      "start": "2017-12-12T00:41:03.725092Z",
+      "end": "2017-12-12T00:41:28.233876Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20171212T004103_20171212T004128_019662_021693_rtc"
+    }
+  ],
+  "2017-12-24": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20171224T004103_20171224T004127_019837_021BF4_rtc",
+      "start": "2017-12-24T00:41:03.079027Z",
+      "end": "2017-12-24T00:41:27.595286Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20171224T004103_20171224T004127_019837_021BF4_rtc"
+    }
+  ],
+  "2018-01-05": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180105T004102_20180105T004127_020012_02217B_rtc",
+      "start": "2018-01-05T00:41:02.607485Z",
+      "end": "2018-01-05T00:41:27.128215Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180105T004102_20180105T004127_020012_02217B_rtc"
+    }
+  ],
+  "2018-01-17": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180117T004102_20180117T004126_020187_02270C_rtc",
+      "start": "2018-01-17T00:41:02.306004Z",
+      "end": "2018-01-17T00:41:26.807337Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180117T004102_20180117T004126_020187_02270C_rtc"
+    }
+  ],
+  "2018-01-29": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180129T004101_20180129T004126_020362_022C93_rtc",
+      "start": "2018-01-29T00:41:01.945325Z",
+      "end": "2018-01-29T00:41:26.471979Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180129T004101_20180129T004126_020362_022C93_rtc"
+    }
+  ],
+  "2018-02-10": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180210T004101_20180210T004126_020537_023230_rtc",
+      "start": "2018-02-10T00:41:01.785449Z",
+      "end": "2018-02-10T00:41:26.328492Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180210T004101_20180210T004126_020537_023230_rtc"
+    }
+  ],
+  "2018-02-22": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_rtc",
+      "start": "2018-02-22T00:41:01.475365Z",
+      "end": "2018-02-22T00:41:26.009374Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180222T004101_20180222T004126_020712_0237C5_rtc"
+    }
+  ],
+  "2018-03-06": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180306T004101_20180306T004126_020887_023D4A_rtc",
+      "start": "2018-03-06T00:41:01.499657Z",
+      "end": "2018-03-06T00:41:26.026113Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180306T004101_20180306T004126_020887_023D4A_rtc"
+    }
+  ],
+  "2018-03-18": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180318T004101_20180318T004126_021062_0242D9_rtc",
+      "start": "2018-03-18T00:41:01.668595Z",
+      "end": "2018-03-18T00:41:26.174093Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180318T004101_20180318T004126_021062_0242D9_rtc"
+    }
+  ],
+  "2018-03-30": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180330T004101_20180330T004126_021237_024863_rtc",
+      "start": "2018-03-30T00:41:01.961802Z",
+      "end": "2018-03-30T00:41:26.497063Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180330T004101_20180330T004126_021237_024863_rtc"
+    }
+  ],
+  "2018-04-11": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180411T004102_20180411T004126_021412_024DD9_rtc",
+      "start": "2018-04-11T00:41:02.332130Z",
+      "end": "2018-04-11T00:41:26.853940Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180411T004102_20180411T004126_021412_024DD9_rtc"
+    }
+  ],
+  "2018-04-23": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180423T004102_20180423T004127_021587_02534E_rtc",
+      "start": "2018-04-23T00:41:02.819464Z",
+      "end": "2018-04-23T00:41:27.336962Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180423T004102_20180423T004127_021587_02534E_rtc"
+    }
+  ],
+  "2018-05-05": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180505T004103_20180505T004127_021762_0258D8_rtc",
+      "start": "2018-05-05T00:41:03.335286Z",
+      "end": "2018-05-05T00:41:27.858723Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180505T004103_20180505T004127_021762_0258D8_rtc"
+    }
+  ],
+  "2018-05-17": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180517T004103_20180517T004128_021937_025E66_rtc",
+      "start": "2018-05-17T00:41:03.973848Z",
+      "end": "2018-05-17T00:41:28.480912Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180517T004103_20180517T004128_021937_025E66_rtc"
+    }
+  ],
+  "2018-05-29": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180529T004104_20180529T004129_022112_026403_rtc",
+      "start": "2018-05-29T00:41:04.653751Z",
+      "end": "2018-05-29T00:41:29.184732Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180529T004104_20180529T004129_022112_026403_rtc"
+    }
+  ],
+  "2018-06-10": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180610T004105_20180610T004130_022287_02697B_rtc",
+      "start": "2018-06-10T00:41:05.496430Z",
+      "end": "2018-06-10T00:41:30.022889Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180610T004105_20180610T004130_022287_02697B_rtc"
+    }
+  ],
+  "2018-06-22": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180622T004106_20180622T004130_022462_026EC7_rtc",
+      "start": "2018-06-22T00:41:06.201673Z",
+      "end": "2018-06-22T00:41:30.729681Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180622T004106_20180622T004130_022462_026EC7_rtc"
+    }
+  ],
+  "2018-07-16": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180716T004107_20180716T004132_022812_02792A_rtc",
+      "start": "2018-07-16T00:41:07.599412Z",
+      "end": "2018-07-16T00:41:32.124402Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180716T004107_20180716T004132_022812_02792A_rtc"
+    }
+  ],
+  "2018-07-28": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180728T004108_20180728T004132_022987_027EB1_rtc",
+      "start": "2018-07-28T00:41:08.282293Z",
+      "end": "2018-07-28T00:41:32.805710Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180728T004108_20180728T004132_022987_027EB1_rtc"
+    }
+  ],
+  "2018-08-09": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180809T004108_20180809T004133_023162_02842B_rtc",
+      "start": "2018-08-09T00:41:08.927197Z",
+      "end": "2018-08-09T00:41:33.458175Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180809T004108_20180809T004133_023162_02842B_rtc"
+    }
+  ],
+  "2018-08-21": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180821T004109_20180821T004134_023337_0289D5_rtc",
+      "start": "2018-08-21T00:41:09.643470Z",
+      "end": "2018-08-21T00:41:34.175822Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180821T004109_20180821T004134_023337_0289D5_rtc"
+    }
+  ],
+  "2018-08-27": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20180827T004029_20180827T004054_012441_016F10_rtc",
+      "start": "2018-08-27T00:40:29.804661Z",
+      "end": "2018-08-27T00:40:54.803379Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20180827T004029_20180827T004054_012441_016F10_rtc"
+    },
+    {
+      "id": "S1B_IW_GRDH_1SDV_20180827T004000_20180827T004029_012441_016F10_rtc",
+      "start": "2018-08-27T00:40:00.787470Z",
+      "end": "2018-08-27T00:40:29.803174Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20180827T004000_20180827T004029_012441_016F10_rtc"
+    }
+  ],
+  "2018-09-02": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180902T004110_20180902T004134_023512_028F64_rtc",
+      "start": "2018-09-02T00:41:10.436660Z",
+      "end": "2018-09-02T00:41:34.966057Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180902T004110_20180902T004134_023512_028F64_rtc"
+    }
+  ],
+  "2018-09-14": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180914T004110_20180914T004135_023687_029500_rtc",
+      "start": "2018-09-14T00:41:10.762451Z",
+      "end": "2018-09-14T00:41:35.296382Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180914T004110_20180914T004135_023687_029500_rtc"
+    }
+  ],
+  "2018-09-26": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20180926T004111_20180926T004135_023862_029AB0_rtc",
+      "start": "2018-09-26T00:41:11.138469Z",
+      "end": "2018-09-26T00:41:35.663519Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20180926T004111_20180926T004135_023862_029AB0_rtc"
+    }
+  ],
+  "2018-10-08": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20181008T004111_20181008T004135_024037_02A06C_rtc",
+      "start": "2018-10-08T00:41:11.323474Z",
+      "end": "2018-10-08T00:41:35.851607Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20181008T004111_20181008T004135_024037_02A06C_rtc"
+    }
+  ],
+  "2018-10-20": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20181020T004111_20181020T004136_024212_02A61E_rtc",
+      "start": "2018-10-20T00:41:11.554510Z",
+      "end": "2018-10-20T00:41:36.076700Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20181020T004111_20181020T004136_024212_02A61E_rtc"
+    }
+  ],
+  "2018-11-01": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20181101T004111_20181101T004135_024387_02ABD0_rtc",
+      "start": "2018-11-01T00:41:11.460853Z",
+      "end": "2018-11-01T00:41:35.996490Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20181101T004111_20181101T004135_024387_02ABD0_rtc"
+    }
+  ],
+  "2018-12-07": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20181207T004110_20181207T004135_024912_02BE80_rtc",
+      "start": "2018-12-07T00:41:10.571553Z",
+      "end": "2018-12-07T00:41:35.071425Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20181207T004110_20181207T004135_024912_02BE80_rtc"
+    }
+  ],
+  "2019-01-12": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20190112T004109_20190112T004133_025437_02D179_rtc",
+      "start": "2019-01-12T00:41:09.060147Z",
+      "end": "2019-01-12T00:41:33.588339Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20190112T004109_20190112T004133_025437_02D179_rtc"
+    }
+  ],
+  "2019-01-24": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20190124T004108_20190124T004133_025612_02D7DC_rtc",
+      "start": "2019-01-24T00:41:08.772133Z",
+      "end": "2019-01-24T00:41:33.286886Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20190124T004108_20190124T004133_025612_02D7DC_rtc"
+    }
+  ],
+  "2019-02-05": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20190205T004108_20190205T004132_025787_02DE38_rtc",
+      "start": "2019-02-05T00:41:08.078916Z",
+      "end": "2019-02-05T00:41:32.619052Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20190205T004108_20190205T004132_025787_02DE38_rtc"
+    }
+  ],
+  "2019-02-11": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190211T004016_20190211T004048_014891_01BCC0_rtc",
+      "start": "2019-02-11T00:40:16.074653Z",
+      "end": "2019-02-11T00:40:48.200375Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190211T004016_20190211T004048_014891_01BCC0_rtc"
+    }
+  ],
+  "2019-02-23": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190223T004010_20190223T004042_015066_01C27A_rtc",
+      "start": "2019-02-23T00:40:10.502181Z",
+      "end": "2019-02-23T00:40:42.634002Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190223T004010_20190223T004042_015066_01C27A_rtc"
+    }
+  ],
+  "2019-03-07": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190307T004010_20190307T004042_015241_01C843_rtc",
+      "start": "2019-03-07T00:40:10.305014Z",
+      "end": "2019-03-07T00:40:42.433765Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190307T004010_20190307T004042_015241_01C843_rtc"
+    }
+  ],
+  "2019-03-19": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190319T004010_20190319T004042_015416_01CDEE_rtc",
+      "start": "2019-03-19T00:40:10.316946Z",
+      "end": "2019-03-19T00:40:42.445576Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190319T004010_20190319T004042_015416_01CDEE_rtc"
+    }
+  ],
+  "2019-03-31": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190331T004010_20190331T004042_015591_01D3A5_rtc",
+      "start": "2019-03-31T00:40:10.768044Z",
+      "end": "2019-03-31T00:40:42.899625Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190331T004010_20190331T004042_015591_01D3A5_rtc"
+    }
+  ],
+  "2019-04-12": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190412T004011_20190412T004043_015766_01D978_rtc",
+      "start": "2019-04-12T00:40:11.055658Z",
+      "end": "2019-04-12T00:40:43.186001Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190412T004011_20190412T004043_015766_01D978_rtc"
+    }
+  ],
+  "2019-04-24": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190424T004011_20190424T004043_015941_01DF45_rtc",
+      "start": "2019-04-24T00:40:11.647975Z",
+      "end": "2019-04-24T00:40:43.767968Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190424T004011_20190424T004043_015941_01DF45_rtc"
+    }
+  ],
+  "2019-05-06": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190506T004012_20190506T004044_016116_01E522_rtc",
+      "start": "2019-05-06T00:40:12.088423Z",
+      "end": "2019-05-06T00:40:44.215624Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190506T004012_20190506T004044_016116_01E522_rtc"
+    }
+  ],
+  "2019-05-18": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190518T004012_20190518T004044_016291_01EA93_rtc",
+      "start": "2019-05-18T00:40:12.686589Z",
+      "end": "2019-05-18T00:40:44.801945Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190518T004012_20190518T004044_016291_01EA93_rtc"
+    }
+  ],
+  "2019-05-30": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190530T004013_20190530T004045_016466_01EFED_rtc",
+      "start": "2019-05-30T00:40:13.213415Z",
+      "end": "2019-05-30T00:40:45.339336Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190530T004013_20190530T004045_016466_01EFED_rtc"
+    }
+  ],
+  "2019-06-11": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190611T004013_20190611T004046_016641_01F522_rtc",
+      "start": "2019-06-11T00:40:13.908532Z",
+      "end": "2019-06-11T00:40:46.041726Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190611T004013_20190611T004046_016641_01F522_rtc"
+    }
+  ],
+  "2019-06-23": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190623T004014_20190623T004046_016816_01FA54_rtc",
+      "start": "2019-06-23T00:40:14.639499Z",
+      "end": "2019-06-23T00:40:46.774182Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190623T004014_20190623T004046_016816_01FA54_rtc"
+    }
+  ],
+  "2019-07-05": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190705T004015_20190705T004047_016991_01FF83_rtc",
+      "start": "2019-07-05T00:40:15.448912Z",
+      "end": "2019-07-05T00:40:47.577421Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190705T004015_20190705T004047_016991_01FF83_rtc"
+    }
+  ],
+  "2019-07-17": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190717T004016_20190717T004048_017166_0204AB_rtc",
+      "start": "2019-07-17T00:40:16.048383Z",
+      "end": "2019-07-17T00:40:48.178443Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190717T004016_20190717T004048_017166_0204AB_rtc"
+    }
+  ],
+  "2019-07-29": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190729T004016_20190729T004048_017341_0209C8_rtc",
+      "start": "2019-07-29T00:40:16.765869Z",
+      "end": "2019-07-29T00:40:48.897300Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190729T004016_20190729T004048_017341_0209C8_rtc"
+    }
+  ],
+  "2019-08-10": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190810T004033_20190810T004052_017516_020F12_rtc",
+      "start": "2019-08-10T00:40:33.908513Z",
+      "end": "2019-08-10T00:40:52.555858Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190810T004033_20190810T004052_017516_020F12_rtc"
+    },
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190810T004008_20190810T004033_017516_020F12_rtc",
+      "start": "2019-08-10T00:40:08.908464Z",
+      "end": "2019-08-10T00:40:33.907019Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190810T004008_20190810T004033_017516_020F12_rtc"
+    }
+  ],
+  "2019-08-22": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190822T004034_20190822T004053_017691_021489_rtc",
+      "start": "2019-08-22T00:40:34.529536Z",
+      "end": "2019-08-22T00:40:53.176864Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190822T004034_20190822T004053_017691_021489_rtc"
+    },
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190822T004009_20190822T004034_017691_021489_rtc",
+      "start": "2019-08-22T00:40:09.529508Z",
+      "end": "2019-08-22T00:40:34.528042Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190822T004009_20190822T004034_017691_021489_rtc"
+    }
+  ],
+  "2019-09-03": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190903T004036_20190903T004104_017866_0219F6_rtc",
+      "start": "2019-09-03T00:40:36.152528Z",
+      "end": "2019-09-03T00:41:04.786592Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190903T004036_20190903T004104_017866_0219F6_rtc"
+    },
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190903T004011_20190903T004036_017866_0219F6_rtc",
+      "start": "2019-09-03T00:40:11.152973Z",
+      "end": "2019-09-03T00:40:36.151012Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190903T004011_20190903T004036_017866_0219F6_rtc"
+    }
+  ],
+  "2019-09-15": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190915T004036_20190915T004105_018041_021F69_rtc",
+      "start": "2019-09-15T00:40:36.728076Z",
+      "end": "2019-09-15T00:41:05.363648Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190915T004036_20190915T004105_018041_021F69_rtc"
+    },
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190915T004011_20190915T004036_018041_021F69_rtc",
+      "start": "2019-09-15T00:40:11.728581Z",
+      "end": "2019-09-15T00:40:36.726634Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190915T004011_20190915T004036_018041_021F69_rtc"
+    }
+  ],
+  "2019-09-27": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190927T004037_20190927T004106_018216_0224CE_rtc",
+      "start": "2019-09-27T00:40:37.392397Z",
+      "end": "2019-09-27T00:41:06.014710Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190927T004037_20190927T004106_018216_0224CE_rtc"
+    },
+    {
+      "id": "S1B_IW_GRDH_1SDV_20190927T004012_20190927T004037_018216_0224CE_rtc",
+      "start": "2019-09-27T00:40:12.391157Z",
+      "end": "2019-09-27T00:40:37.390864Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20190927T004012_20190927T004037_018216_0224CE_rtc"
+    }
+  ],
+  "2019-10-09": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20191009T004014_20191009T004039_018391_022A53_rtc",
+      "start": "2019-10-09T00:40:14.938170Z",
+      "end": "2019-10-09T00:40:39.936510Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20191009T004014_20191009T004039_018391_022A53_rtc"
+    }
+  ],
+  "2019-10-21": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20191021T004015_20191021T004040_018566_022FB3_rtc",
+      "start": "2019-10-21T00:40:15.156235Z",
+      "end": "2019-10-21T00:40:40.154628Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20191021T004015_20191021T004040_018566_022FB3_rtc"
+    }
+  ],
+  "2019-10-27": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20191027T004117_20191027T004142_029637_03600F_rtc",
+      "start": "2019-10-27T00:41:17.673422Z",
+      "end": "2019-10-27T00:41:42.182499Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20191027T004117_20191027T004142_029637_03600F_rtc"
+    }
+  ],
+  "2019-11-02": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20191102T004014_20191102T004039_018741_023531_rtc",
+      "start": "2019-11-02T00:40:14.924047Z",
+      "end": "2019-11-02T00:40:39.922442Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20191102T004014_20191102T004039_018741_023531_rtc"
+    }
+  ],
+  "2019-11-08": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20191108T004117_20191108T004142_029812_036642_rtc",
+      "start": "2019-11-08T00:41:17.753901Z",
+      "end": "2019-11-08T00:41:42.276402Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20191108T004117_20191108T004142_029812_036642_rtc"
+    }
+  ],
+  "2019-11-14": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20191114T004015_20191114T004040_018916_023AD7_rtc",
+      "start": "2019-11-14T00:40:15.034350Z",
+      "end": "2019-11-14T00:40:40.032730Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20191114T004015_20191114T004040_018916_023AD7_rtc"
+    }
+  ],
+  "2019-11-20": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20191120T004117_20191120T004142_029987_036C50_rtc",
+      "start": "2019-11-20T00:41:17.514892Z",
+      "end": "2019-11-20T00:41:42.034466Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20191120T004117_20191120T004142_029987_036C50_rtc"
+    }
+  ],
+  "2019-11-26": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20191126T004014_20191126T004039_019091_024078_rtc",
+      "start": "2019-11-26T00:40:14.668764Z",
+      "end": "2019-11-26T00:40:39.667147Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20191126T004014_20191126T004039_019091_024078_rtc"
+    }
+  ],
+  "2019-12-02": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20191202T004117_20191202T004141_030162_037260_rtc",
+      "start": "2019-12-02T00:41:17.042738Z",
+      "end": "2019-12-02T00:41:41.557883Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20191202T004117_20191202T004141_030162_037260_rtc"
+    }
+  ],
+  "2019-12-08": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20191208T004014_20191208T004039_019266_024600_rtc",
+      "start": "2019-12-08T00:40:14.257974Z",
+      "end": "2019-12-08T00:40:39.256370Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20191208T004014_20191208T004039_019266_024600_rtc"
+    }
+  ],
+  "2019-12-14": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20191214T004116_20191214T004141_030337_03786D_rtc",
+      "start": "2019-12-14T00:41:16.673737Z",
+      "end": "2019-12-14T00:41:41.197816Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20191214T004116_20191214T004141_030337_03786D_rtc"
+    }
+  ],
+  "2019-12-20": [
+    {
+      "id": "S1B_IW_GRDH_1SDV_20191220T004013_20191220T004038_019441_024B95_rtc",
+      "start": "2019-12-20T00:40:13.764066Z",
+      "end": "2019-12-20T00:40:38.762441Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1B_IW_GRDH_1SDV_20191220T004013_20191220T004038_019441_024B95_rtc"
+    }
+  ],
+  "2019-12-26": [
+    {
+      "id": "S1A_IW_GRDH_1SDV_20191226T004114_20191226T004143_030512_037E77_rtc",
+      "start": "2019-12-26T00:41:14.978632Z",
+      "end": "2019-12-26T00:41:43.472869Z",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20191226T004114_20191226T004143_030512_037E77_rtc"
+    }
+  ]
+}

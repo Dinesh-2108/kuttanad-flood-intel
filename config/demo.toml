@@ -1,0 +1,19 @@
+# Phase 4 demo configuration. Paths are relative to the repository root.
+[paths]
+phase1     = "phase1"       # Phase 1 study area and data readiness (checked with Node.js if present)
+detection  = "detection"    # Phase 2 Sentinel-1/2 flood detection package
+prediction = "prediction"   # Phase 3 72 h location-based likelihood package
+outputs    = "outputs"      # integrated Phase 4 products (overwritten on each run)
+
+[run]
+snapshot_check = true   # compare delivered bytes with SHA256SUMS before regenerating
+detect         = true   # re-run Phase 2 detect.py + verify.py + figures.py (~5 s)
+predict        = true   # re-run Phase 3 prepare_cells, forecast, present, verify (~25 s)
+
+[demo]
+# Which forecast cycle the dashboard and figure 04 open on. Must be one of the 4 cycles:
+# 2018-08-13, 2018-08-17, 2018-08-18, 2018-08-24 (00 UTC). Leads: 6, 12, 24, 48, 72.
+highlight_issue_utc = "2018-08-24T00:00:00Z"
+highlight_lead_h    = 72
+probability_cutoff  = 0.5
+label = "EXPERIMENTAL research output - not an official flood warning"

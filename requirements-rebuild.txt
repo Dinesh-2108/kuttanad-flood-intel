@@ -1,0 +1,7 @@
+-r requirements.txt
+# only for rebuilding inputs from public sources (prediction/fetch_*.py)
+shapely==2.2.0
+netCDF4==1.7.5.1
+eccodes==2.50.1
+eccodeslib==2.50.0.34
+# detection/download.mjs additionally needs Node.js 24 + `npm ci --ignore-scripts` (detection/package-lock.json)
